@@ -29,5 +29,3 @@ Trong trang này, tôi sẽ tổng hợp lại toàn bộ quá trình thực t�
 **Tuần 10:** [Thiết lập quy trình tự động hóa CI/CD cho Amazon ECS (GitLab, GitHub Actions, AWS CodeBuild)](./1.10-Week10/)
 
 **Tuần 11:** [Tìm hiểu chiến lược tối ưu chi phí (FinOps) với AWS Savings Plans và Reserved Instances](./1.11-Week11/)
-
-**Tuần 12:** [Thực hành phân tích chi phí (Cost and Usage Analysis) và hoàn thiện đồ án/project cuối kỳ](./1.12-Week12/)
