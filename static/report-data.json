@@ -1,0 +1,1366 @@
+{
+  "worklogs": [
+    {
+      "weekNum": 1,
+      "en": {
+        "objectives": "- Familiarize with the working environment, team members, and regulations of the First Cloud AI Journey (FCAJ) program.\n- Understand basic Cloud Computing concepts and how to navigate the AWS Management Console.\n- Create and secure an AWS Account (Free Tier).\n- Complete the 5 \"Explore AWS\" hands-on tasks to earn $100 in AWS Credits for the upcoming internship project.\n- Master Cost Management (FinOps) processes and safe resource cleanup (Resource Lifecycle).\n- Form a team to prepare for the actual project implementation phase.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Read orientation documents, get acquainted with the program's internal website.\n- Understand reporting rules (scoring, worklog).\n- Create and verify a standard AWS account.",
+            "start": "09/14/2026",
+            "end": "09/14/2026",
+            "ref": "[FCAJ Rules System](https://hcm-rules.awsfcaj.com/)\n[Create AWS Account](https://aws.amazon.com/free/)"
+          },
+          {
+            "day": "Tue",
+            "desc": "- Compute & FinOps Practice:\n- Launch and access an Amazon EC2 instance (t3.micro).\n- Terminate the EC2 instance immediately after completion.\n- Create an AWS Budget to set up billing alerts.",
+            "start": "09/15/2026",
+            "end": "09/15/2026",
+            "ref": "[AWS Console - EC2](https://console.aws.amazon.com/ec2/)\n[AWS Console - Billing](https://console.aws.amazon.com/billing/)"
+          },
+          {
+            "day": "Wed",
+            "desc": "- Serverless & Database Practice:\n- Write and deploy a basic web app using AWS Lambda.\n- Provision an Amazon RDS (MySQL) database using the Free Tier template.\n- Safely delete the RDS instance (without retaining Snapshots & Automated backups).",
+            "start": "09/16/2026",
+            "end": "09/16/2026",
+            "ref": "[AWS Console - Lambda](https://console.aws.amazon.com/lambda/)\n[AWS Console - RDS](https://console.aws.amazon.com/rds/)"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Generative AI & Wrap-up Practice:\n- Request Model Access and test Foundation Models on Amazon Bedrock.\n- Check and confirm the received credits in the Billing (Credits) dashboard.",
+            "start": "09/17/2026",
+            "end": "09/17/2026",
+            "ref": "[AWS Console - Bedrock](https://console.aws.amazon.com/bedrock/)"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Networking & Team Building:\n- Interact and connect with other interns in the program.\n- Form a project team and have initial discussions for practical problem-solving ideas.",
+            "start": "09/18/2026",
+            "end": "09/18/2026",
+            "ref": "Internal Discussion"
+          }
+        ],
+        "achievements": "Monday:\n- Clearly understood internship regulations and the operational flow of the internal FCAJ system.\n- Successfully created an AWS Account and learned how to use the AWS Management Console.\nTuesday:\n- Understood the EC2 lifecycle, knowing how to provision and terminate instances to avoid hidden costs.\n- Successfully configured an AWS Budget, ensuring financial safety for the account.\nWednesday:\n- Approached Serverless architecture, learning how to publish a Lambda function via Function URL.\n- Successfully configured RDS and grasped the \"hidden cost\" pitfalls (Automated backups) to avoid when deleting databases.\nThursday:\n- Learned how to handle quota limit errors (ThrottlingException) on Amazon Bedrock.\n- **Successfully completed the 5 \"Explore AWS\" tasks, claiming $100 in AWS Credits** as practical capital for the upcoming internship weeks.\nFriday:\n- Successfully formed a team, creating a solid foundation to start assigning tasks and designing the AWS system architecture for the upcoming project."
+      },
+      "vi": {
+        "objectives": "- Làm quen với môi trường làm việc, thành viên team và quy định của chương trình First Cloud AI Journey (FCAJ).\n- Hiểu các khái niệm Cloud Computing cơ bản và cách sử dụng AWS Management Console.\n- Tạo và bảo mật AWS Account (Free Tier).\n- Hoàn thành chuỗi 5 nhiệm vụ thực hành (Explore AWS) để nhận 100$ AWS Credit phục vụ cho đồ án/dự án thực tập.\n- Nắm vững quy trình quản lý chi phí (FinOps) và dọn dẹp tài nguyên (Resource Lifecycle) an toàn.\n- Lập đội nhóm (team) để chuẩn bị cho giai đoạn triển khai dự án thực tế.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Đọc tài liệu định hướng, làm quen với hệ thống website nội bộ của chương trình.\n- Nắm bắt các quy định báo cáo (scoring, worklog).\n- Tạo và xác minh tài khoản AWS tiêu chuẩn.",
+            "start": "14/09/2026",
+            "end": "14/09/2026",
+            "ref": "[Hệ thống FCAJ Rules](https://hcm-rules.awsfcaj.com/)\n[Tạo tài khoản AWS](https://aws.amazon.com/free/)"
+          },
+          {
+            "day": "3",
+            "desc": "- Thực hành Compute & FinOps:\n- Khởi tạo và truy cập máy ảo Amazon EC2 (t3.micro).\n- Dọn dẹp (Terminate) EC2 ngay sau khi hoàn thành.\n- Tạo AWS Budgets để thiết lập cảnh báo ngân sách.",
+            "start": "15/09/2026",
+            "end": "15/09/2026",
+            "ref": "[AWS Console - EC2](https://console.aws.amazon.com/ec2/)\n[AWS Console - Billing](https://console.aws.amazon.com/billing/)"
+          },
+          {
+            "day": "4",
+            "desc": "- Thực hành Serverless & Database:\n- Viết và triển khai web app cơ bản bằng AWS Lambda.\n- Khởi tạo cơ sở dữ liệu Amazon RDS (MySQL) chuẩn Free Tier.\n- Xóa an toàn RDS (không giữ lại Snapshot & Automated backups).",
+            "start": "16/09/2026",
+            "end": "16/09/2026",
+            "ref": "[AWS Console - Lambda](https://console.aws.amazon.com/lambda/)\n[AWS Console - RDS](https://console.aws.amazon.com/rds/)"
+          },
+          {
+            "day": "5",
+            "desc": "- Thực hành Generative AI & Tổng kết:\n- Yêu cầu Model Access và trải nghiệm Foundation Model trên Amazon Bedrock.\n- Kiểm tra và xác nhận trang Billing (Credits) đã nhận đủ khoản tín dụng hỗ trợ.",
+            "start": "17/09/2026",
+            "end": "17/09/2026",
+            "ref": "[AWS Console - Bedrock](https://console.aws.amazon.com/bedrock/)"
+          },
+          {
+            "day": "6",
+            "desc": "- Kết nối & Thành lập nhóm:\n- Giao lưu, kết nối với các thực tập sinh khác trong chương trình.\n- Thành lập team dự án, thảo luận sơ bộ chuẩn bị lên ý tưởng triển khai bài toán thực tế.",
+            "start": "18/09/2026",
+            "end": "18/09/2026",
+            "ref": "Thảo luận nội bộ"
+          }
+        ],
+        "achievements": "Thứ 2:\n- Nắm rõ quy định thực tập và luồng vận hành của hệ thống FCAJ nội bộ.\n- Tạo thành công AWS Account và hiểu cách sử dụng AWS Management Console.\nThứ 3:\n- Hiểu vòng đời của máy ảo EC2, biết cách khởi tạo và dọn dẹp để không phát sinh chi phí ngầm.\n- Thiết lập thành công AWS Budget, đảm bảo an toàn tài chính cho tài khoản.\nThứ 4:\n- Tiếp cận kiến trúc Serverless, biết cách public một hàm Lambda qua Function URL.\n- Cấu hình thành công RDS và nắm được \"điểm chết\" dễ mất tiền (Automated backups) để phòng tránh khi xóa DB.\nThứ 5:\n- Nắm được cách xử lý khi gặp lỗi hạn mức (ThrottlingException) trên Amazon Bedrock.\n- Hoàn thành xuất sắc 5 nhiệm vụ \"Explore AWS\", nhận thành công 100$ AWS Credit làm vốn thực hành cho các tuần thực tập tiếp theo.\nThứ 6:\n- Thành lập team thành công, tạo bước đệm vững chắc để bắt đầu phân công công việc và thiết kế kiến trúc hệ thống trên AWS cho dự án sắp tới."
+      }
+    },
+    {
+      "weekNum": 2,
+      "en": {
+        "objectives": "- Familiarize with advanced labs on the internal learning platform `cloudjourney.awsstudygroup.com`.\n- Practice Cost Optimization by automating the start/stop of EC2 instances using AWS Lambda.\n- Learn how to integrate cloud resource status notifications with chat applications (Slack Incoming Webhooks).\n- Explore concepts of Operations and Security within the AWS architecture.\n- Attend the official Kickstart event of the FCAJ Buildrathon 2026 program at the office.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Access the `cloudjourney.awsstudygroup.com` platform.\n- Read the preparation steps for the EC2 cost optimization lab using Lambda.\n- Understand the process of building a baseline network (VPC) and virtual firewall (Security Group).",
+            "start": "09/21/2026",
+            "end": "09/21/2026",
+            "ref": "[000022 Lab - Preparation steps](https://000022.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "Tue",
+            "desc": "- **Automation Practice:**\n- Create a VPC and Security Group as instructed.\n- Initialize an EC2 instance as a target to test the auto start/stop features.",
+            "start": "09/22/2026",
+            "end": "09/22/2026",
+            "ref": "[000022 Lab - Preparation steps](https://000022.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "Wed",
+            "desc": "- **Integration Practice:**\n- Configure Slack Incoming Webhooks.\n- Create and assign an IAM Role for an AWS Lambda function to send EC2 status notifications to a Slack channel.",
+            "start": "09/23/2026",
+            "end": "09/23/2026",
+            "ref": "[000022 Lab - Create Role for Lambda](https://000022.awsfcaj.com/4-createroleforlambda/)"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Execute tests on the automated EC2 start/stop and notification flow.\n- Complete the lab and perform resource cleanup to avoid unexpected charges.",
+            "start": "09/24/2026",
+            "end": "09/24/2026",
+            "ref": "[000022 Lab - Testing results](https://000022.awsfcaj.com/6-testingresults/)\n[000022 Lab - Clean up](https://000022.awsfcaj.com/7-cleanup/)"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Research theoretical documents on Operations and Security.\n- Learn about Amazon Cloudwatch, Resource Groups, AWS System Manager, and IAM Permission Boundaries.",
+            "start": "09/25/2026",
+            "end": "09/25/2026",
+            "ref": "[The First Cloud Journey - Optimizing the system](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "Sat",
+            "desc": "- **Offline Event:** Attend the \"FCAJ Buildrathon 2026 Season 1 - Kickstart !\" at the AWS Bitexco Office.\n- Listen to the rules briefing, meet, and network directly with teams and Mentors.",
+            "start": "09/26/2026",
+            "end": "09/26/2026",
+            "ref": "Kickoff Event - Bitexco"
+          }
+        ],
+        "achievements": "Monday - Thursday:\n- Understood and successfully deployed an infrastructure management automation flow: Using AWS Lambda to start/stop EC2 for Cost Optimization.\n- Learned how to configure an IAM Role for Lambda and integrate APIs to push real-time notifications to Slack (Incoming Webhooks).\n- Continued to maintain strict discipline in resource cleanup after labs.\nFriday:\n- Expanded knowledge on system monitoring, management, and security tools on AWS (Cloudwatch, System Manager, SSO, WAF...).\nSaturday:\n- Fully participated in the Kickstart event, clearly understood the rules of the Buildrathon season, and strengthened teamwork with members."
+      },
+      "vi": {
+        "objectives": "- Làm quen với các bài lab nâng cao trên trang học tập nội bộ `cloudjourney.awsstudygroup.com`.\n- Thực hành tối ưu hóa chi phí hệ thống (Cost Optimization) thông qua việc tự động hóa bật/tắt EC2 bằng AWS Lambda.\n- Tìm hiểu cách tích hợp thông báo trạng thái tài nguyên Cloud về ứng dụng chat (Slack Incoming Webhooks).\n- Tìm hiểu các khái niệm về vận hành (Operate) và Bảo mật (Security) trong kiến trúc AWS.\n- Tham gia sự kiện Kickstart chính thức của chương trình FCAJ Buildrathon 2026 tại văn phòng.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Truy cập nền tảng `cloudjourney.awsstudygroup.com`.\n- Đọc tài liệu chuẩn bị cho bài lab tối ưu hóa chi phí EC2 bằng Lambda.\n- Hiểu quy trình tạo môi trường mạng cơ sở (VPC) và tường lửa ảo (Security Group).",
+            "start": "21/09/2026",
+            "end": "21/09/2026",
+            "ref": "[000022 Lab - Preparation steps](https://000022.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "3",
+            "desc": "- **Thực hành Tự động hóa (Automation):**\n- Khởi tạo VPC và Security Group theo hướng dẫn.\n- Khởi tạo EC2 instance làm mục tiêu (target) để test tính năng start/stop.",
+            "start": "22/09/2026",
+            "end": "22/09/2026",
+            "ref": "[000022 Lab - Preparation steps](https://000022.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "4",
+            "desc": "- **Thực hành Tích hợp (Integration):**\n- Cấu hình Slack Incoming Webhooks.\n- Viết và cấp quyền (IAM Role) cho hàm AWS Lambda để gửi thông báo trạng thái EC2 về kênh Slack.",
+            "start": "23/09/2026",
+            "end": "23/09/2026",
+            "ref": "[000022 Lab - Create Role for Lambda](https://000022.awsfcaj.com/4-createroleforlambda/)"
+          },
+          {
+            "day": "5",
+            "desc": "- Thực hiện kiểm thử (Testing) luồng tự động bật/tắt EC2 và gửi thông báo.\n- Hoàn thành bài lab và dọn dẹp sạch sẽ toàn bộ tài nguyên (Clean up resources) để tránh phí phát sinh.",
+            "start": "24/09/2026",
+            "end": "24/09/2026",
+            "ref": "[000022 Lab - Testing results](https://000022.awsfcaj.com/6-testingresults/)\n[000022 Lab - Clean up](https://000022.awsfcaj.com/7-cleanup/)"
+          },
+          {
+            "day": "6",
+            "desc": "- Nghiên cứu tài liệu lý thuyết về Vận hành (Operate) và Bảo mật (Security).\n- Tìm hiểu về Amazon Cloudwatch, Resource Groups, AWS System Manager và IAM Permission Boundary.",
+            "start": "25/09/2026",
+            "end": "25/09/2026",
+            "ref": "[The First Cloud Journey - Optimizing the system](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "7",
+            "desc": "- **Sự kiện Offline:** Tham gia buổi \"FCAJ Buildrathon 2026 Season 1 - Kickstart !\" tại Văn phòng AWS Bitexco.\n- Lắng nghe phổ biến thể lệ, gặp gỡ giao lưu trực tiếp với các team và Mentor.",
+            "start": "26/09/2026",
+            "end": "26/09/2026",
+            "ref": "Sự kiện Kickoff - Bitexco"
+          }
+        ],
+        "achievements": "Thứ 2 - Thứ 5:\n- Hiểu và triển khai thành công luồng tự động hóa quản lý hạ tầng: Sử dụng AWS Lambda để start/stop EC2 nhằm tối ưu chi phí (Cost Optimization).\n- Biết cách cấu hình IAM Role cho Lambda và tích hợp API đẩy thông báo thời gian thực về Slack (Incoming Webhooks).\n- Tiếp tục duy trì kỷ luật dọn dẹp tài nguyên (Clean up) an toàn sau khi lab.\nThứ 6:\n- Mở rộng kiến thức về các công cụ giám sát, quản lý và bảo mật hệ thống trên AWS (Cloudwatch, System Manager, SSO, WAF...).\nThứ 7:\n- Tham gia đầy đủ sự kiện Kickstart, hiểu rõ luật chơi của mùa giải Buildrathon và thắt chặt tinh thần làm việc nhóm với các thành viên."
+      }
+    },
+    {
+      "weekNum": 3,
+      "en": {
+        "objectives": "- Master the knowledge of Operations and System Monitoring on the AWS platform.\n- Practice deploying a visual monitoring solution by integrating Grafana with Amazon Cloudwatch.\n- Understand the security authorization process (IAM Role & User) for third-party services accessing AWS resources.\n- Participate in the technology and networking event series (AWS Cloud & AI Day Watch Party & Fireside Chat with CTO Werner Vogels).",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Research theoretical documents on System Optimization methods (Operational Excellence, Security, Reliability, Performance, Cost Optimization).\n- Plan for the System Monitor lab with Grafana.",
+            "start": "09/28/2026",
+            "end": "09/28/2026",
+            "ref": "[The First Cloud Journey - Optimizing the system](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "Tue",
+            "desc": "- **Network Architecture & Compute Practice:**\n- Create a new VPC and Subnet.\n- Configure Security Group to allow access.\n- Provision a Linux EC2 Instance as the monitoring server.",
+            "start": "09/29/2026",
+            "end": "09/29/2026",
+            "ref": "[Lab - Preparatory steps (Step 1-3)](https://000029.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "Wed",
+            "desc": "- **Security (IAM) Practice:**\n- Create an IAM User and generate an Access Key.\n- Create an IAM Role with the necessary permissions to read metrics from Cloudwatch.\n- Assign the newly created IAM Role to the Linux EC2 Instance.",
+            "start": "09/30/2026",
+            "end": "09/30/2026",
+            "ref": "[Lab - Preparatory steps (Step 4-6)](https://000029.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "Thu",
+            "desc": "- **Deployment & Integration Practice:**\n- Install Grafana on the Linux EC2 Instance.\n- Connect the Data Source between Grafana and Amazon Cloudwatch.\n- Design a Dashboard to visualize system performance metrics.",
+            "start": "10/01/2026",
+            "end": "10/01/2026",
+            "ref": "[Lab - Installing & Monitoring with Grafana](https://000029.awsfcaj.com/)"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Safely clean up all provisioned lab resources (EC2, VPC, IAM, Access Key).\n- **Attend Offline Event:** Present at the AWS Bitexco office for the Fireside Chat with Dr. Werner Vogels (Global CTO of Amazon).\n- Finalize event reports for the Watch Party and Fireside Chat.",
+            "start": "10/02/2026",
+            "end": "10/02/2026",
+            "ref": "[Lab - Clean up resources](https://000029.awsfcaj.com/5-cleanup/)"
+          }
+        ],
+        "achievements": "Monday - Wednesday:\n- System Architecture Mindset: Deeply researched the pillars of the AWS Well-Architected Framework (especially Operational Excellence and Security), thereby forming an enterprise-standard infrastructure design mindset: ensuring high performance while optimizing costs.\n- Network & Security Deployment: Successfully configured the baseline network (VPC, Subnets) and virtual firewalls (Security Groups) for EC2 servers. Through this, gained a clear understanding of network traffic flows and how to isolate resources to prevent unauthorized access.\n- Identity & Access Management (IAM): Mastered the process of provisioning IAM Users, generating Access Keys, and properly attaching IAM Roles to EC2. Applying the \"least privilege\" principle ensures absolute security when third-party systems make API calls to AWS.\nThursday - Friday:\n- Mastering System Monitoring: Successfully installed and configured Grafana on a Linux EC2 instance, seamlessly integrating it with Amazon Cloudwatch as a Data Source. Designed a visual Dashboard to monitor server health metrics (CPU, Network, Disk) in real-time.\n- Cost Management Discipline (FinOps): Strictly adhered to the resource cleanup process (Terminating EC2, Deleting VPC/IAM). This thorough review ensured the account generated zero hidden costs ($0 cost) after the lab.\n- Mindset Growth & Networking: Gained invaluable insights from the live Fireside Chat with Dr. Werner Vogels (Amazon Global CTO). Absorbed the \"Now Go Build\" philosophy and the \"design for failure\" mindset, while significantly expanding my professional network within the AWS expert community in Vietnam."
+      },
+      "vi": {
+        "objectives": "- Nắm vững kiến thức về Vận hành (Operate) và Giám sát hệ thống (Monitoring) trên nền tảng AWS.\n- Thực hành triển khai giải pháp giám sát trực quan bằng cách tích hợp Grafana với Amazon Cloudwatch.\n- Hiểu rõ quy trình cấp quyền bảo mật (IAM Role & User) cho các dịch vụ bên thứ ba truy cập tài nguyên AWS.\n- Tham gia chuỗi sự kiện công nghệ và networking (AWS Cloud & AI Day Watch Party & Fireside Chat với CTO Werner Vogels).",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Nghiên cứu tài liệu tổng quan về các phương pháp Tối ưu hóa hệ thống (Operational Excellence, Security, Reliability, Performance, Cost Optimization).\n- Lập kế hoạch cho bài lab System Monitor với Grafana.",
+            "start": "28/09/2026",
+            "end": "28/09/2026",
+            "ref": "[The First Cloud Journey - Optimizing the system](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "3",
+            "desc": "- **Thực hành Kiến trúc Mạng & Compute:**\n- Tạo VPC và Subnet mới.\n- Cấu hình Security Group cho phép truy cập.\n- Khởi tạo một Linux EC2 Instance làm máy chủ giám sát.",
+            "start": "29/09/2026",
+            "end": "29/09/2026",
+            "ref": "[Lab - Preparatory steps (Step 1-3)](https://000029.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "4",
+            "desc": "- **Thực hành Bảo mật (IAM):**\n- Khởi tạo IAM User và tạo Access Key.\n- Tạo IAM Role với các quyền cần thiết để đọc metrics từ Cloudwatch.\n- Gán (Assign) IAM Role vừa tạo cho Linux EC2 Instance.",
+            "start": "30/09/2026",
+            "end": "30/09/2026",
+            "ref": "[Lab - Preparatory steps (Step 4-6)](https://000029.awsfcaj.com/2-prerequiste/)"
+          },
+          {
+            "day": "5",
+            "desc": "- **Thực hành Triển khai & Tích hợp:**\n- Cài đặt Grafana lên Linux EC2 Instance.\n- Kết nối Data Source giữa Grafana và Amazon Cloudwatch.\n- Thiết kế Dashboard để trực quan hóa các chỉ số hiệu suất hệ thống.",
+            "start": "01/10/2026",
+            "end": "01/10/2026",
+            "ref": "[Lab - Installing & Monitoring with Grafana](https://000029.awsfcaj.com/)"
+          },
+          {
+            "day": "6",
+            "desc": "- Dọn dẹp an toàn toàn bộ tài nguyên lab đã khởi tạo (EC2, VPC, IAM, Access Key).\n- **Tham dự sự kiện Offline:** Có mặt tại văn phòng AWS Bitexco tham gia buổi Fireside Chat cùng Tiến sĩ Werner Vogels (CTO toàn cầu của Amazon).\n- Hoàn thiện bài thu hoạch sự kiện Watch Party và Fireside Chat.",
+            "start": "02/10/2026",
+            "end": "02/10/2026",
+            "ref": "[Lab - Clean up resources](https://000029.awsfcaj.com/5-cleanup/)"
+          }
+        ],
+        "achievements": "Thứ 2 - Thứ 4:\n- Tư duy kiến trúc hệ thống: Nghiên cứu sâu về các trụ cột của AWS Well-Architected Framework (đặc biệt là Operational Excellence và Security), từ đó hình thành tư duy thiết kế hạ tầng chuẩn doanh nghiệp: vừa đảm bảo hiệu suất cao, vừa tối ưu hóa chi phí.\n- Triển khai mạng & bảo mật: Tự tay cấu hình thành công mạng cơ sở (VPC, Subnet) và tường lửa ảo (Security Group) cho máy chủ EC2. Qua đó, hiểu rõ luồng giao tiếp mạng và cách cô lập tài nguyên để ngăn chặn các truy cập trái phép.\n- Quản trị quyền truy cập (IAM): Nắm vững quy trình khởi tạo IAM User, Access Key và đặc biệt là cách gắn IAM Role cho EC2. Việc áp dụng đúng nguyên tắc \"đặc quyền tối thiểu\" (least privilege) giúp đảm bảo an toàn tuyệt đối khi hệ thống bên ngoài gọi API vào AWS.\nThứ 5 - Thứ 6:\n- Làm chủ hệ thống giám sát (Monitoring): Cài đặt và cấu hình thành công Grafana trên Linux EC2, kết nối trơn tru với Amazon Cloudwatch. Tự thiết kế Dashboard trực quan để theo dõi các chỉ số sức khỏe của máy chủ (CPU, Network, Disk) theo thời gian thực.\n- Kỷ luật quản trị chi phí (FinOps): Tuân thủ nghiêm ngặt quy trình dọn dẹp tài nguyên (Terminate EC2, Delete VPC/IAM). Việc rà soát kỹ lưỡng giúp tài khoản đảm bảo không phát sinh bất kỳ chi phí ngầm nào ($0 cost) sau khi làm lab.\n- Phát triển tư duy & Networking: Gặt hái được những góc nhìn vô giá từ buổi trò chuyện trực tiếp với Tiến sĩ Werner Vogels (CTO Amazon). Lĩnh hội triết lý \"Now Go Build\" và tư duy \"thiết kế cho sự thất bại\" (design for failure), đồng thời mở rộng mạng lưới kết nối với cộng đồng chuyên gia AWS tại Việt Nam."
+      }
+    },
+    {
+      "weekNum": 4,
+      "en": {
+        "objectives": "- Enhance Operations skills by managing large-scale AWS resources using Tags and Resource Groups[cite: 8].\n- Research and practice the advanced Attribute-Based Access Control (ABAC) model through IAM combined with Tags[cite: 8].\n- Familiarize with AWS Systems Manager to automate server administration tasks[cite: 8].\n- Conduct team brainstorming, align on objectives, and finalize the actual project topic for the FCAJ Buildrathon program.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- **Resource Management Practice:**\n- Learn enterprise Tagging Strategies.\n- Complete the lab *Manage resources in groups with Tag and Resource Groups*[cite: 8].",
+            "start": "10/05/2026",
+            "end": "10/05/2026",
+            "ref": "[AWS Study Group - Optimize](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "Tue",
+            "desc": "- **Advanced Security Practice (ABAC):**\n- Understand the differences between RBAC and ABAC.\n- Complete the lab *Manage EC2 service access with Tag through IAM*[cite: 8].",
+            "start": "10/06/2026",
+            "end": "10/06/2026",
+            "ref": "[AWS Study Group - Optimize](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "Wed",
+            "desc": "- **Operations Automation Practice:**\n- Explore AWS Systems Manager features (Run Command, Patch Manager).\n- Complete the lab *Service management and task automation using AWS System Manager*[cite: 8].",
+            "start": "10/07/2026",
+            "end": "10/07/2026",
+            "ref": "[AWS Study Group - Optimize](https://000031.awsfcaj.com/)"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Clean up lab resources (Terminate EC2, delete Tags, Resource Groups, IAM Policies) to ensure no incurred costs.\n- Read preparatory documents for the team project.",
+            "start": "10/08/2026",
+            "end": "10/08/2026",
+            "ref": "[AWS Console](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "Fri",
+            "desc": "- **Team Meeting & Project Finalization:**\n- Host a team brainstorming session.\n- Evaluate project feasibility (time constraints, technical skills, AWS Credit budget).\n- Unify and finalize the project topic to prepare for architecture design.",
+            "start": "10/09/2026",
+            "end": "10/09/2026",
+            "ref": "Internal Team Discussion"
+          }
+        ],
+        "achievements": "Monday - Wednesday:\n- **Large-scale Governance Mindset:** Mastered classifying and managing thousands of scattered resources via AWS Resource Groups and Tags. Applying a proper Tagging Strategy optimizes future Cost Allocation.\n- **Flexible Security with ABAC:** Instead of strictly Role-Based Access Control, I learned to use Tags as IAM authorization conditions. This prevents an engineer in Project A from accidentally modifying/deleting EC2 instances in Project B, even if they share the same job title.\n- **Operations Automation:** Grasped the power of AWS Systems Manager in administrating fleets of servers (running commands, automated patching) without opening SSH (Port 22), significantly boosting security and operational efficiency.\nThursday - Friday:\n- **Financial Discipline (FinOps):** Continued the habit of thoroughly reviewing and cleaning up resources post-lab, safeguarding the current AWS Credits for the final project.\n- **Teamwork & Ideation Skills:** Leveraged practical knowledge from previous weeks and Talkshows to assess technical risks. The team successfully agreed upon a viable project topic that addresses real-world pain points, fully preparing us for the Architecture Design phase next week."
+      },
+      "vi": {
+        "objectives": "- Nâng cao kỹ năng Vận hành (Operate) thông qua việc quản lý tài nguyên AWS quy mô lớn bằng Tag và Resource Groups[cite: 8].\n- Nghiên cứu và thực hành mô hình phân quyền bảo mật cấp cao (ABAC) thông qua IAM kết hợp với Tag[cite: 8].\n- Làm quen với công cụ AWS Systems Manager để tự động hóa các tác vụ quản trị máy chủ[cite: 8].\n- Thảo luận nhóm (Brainstorming), thống nhất và chốt đề tài dự án thực tế cho chương trình FCAJ Buildrathon.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- **Thực hành Quản lý tài nguyên:**\n- Tìm hiểu chiến lược đánh thẻ (Tagging Strategy) cho doanh nghiệp.\n- Hoàn thành lab *Manage resources in groups with Tag and Resource Groups*[cite: 8].",
+            "start": "05/10/2026",
+            "end": "05/10/2026",
+            "ref": "[AWS Study Group - Optimize](https://000027.awsfcaj.com/)"
+          },
+          {
+            "day": "3",
+            "desc": "- **Thực hành Bảo mật nâng cao (ABAC):**\n- Tìm hiểu sự khác biệt giữa RBAC và ABAC.\n- Hoàn thành lab *Manage EC2 service access with Tag through IAM*[cite: 8].",
+            "start": "06/10/2026",
+            "end": "06/10/2026",
+            "ref": "[AWS Study Group - Optimize](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "4",
+            "desc": "- **Thực hành Tự động hóa Vận hành:**\n- Khám phá các tính năng của AWS Systems Manager (Run Command, Patch Manager).\n- Hoàn thành lab *Service management and task automation using AWS System Manager*[cite: 8].",
+            "start": "07/10/2026",
+            "end": "07/10/2026",
+            "ref": "[AWS Study Group - Optimize](https://000028.awsfcaj.com/)"
+          },
+          {
+            "day": "5",
+            "desc": "- Dọn dẹp tài nguyên lab (Terminate EC2, xóa Tags, Resource Groups, IAM Policy) để đảm bảo không phát sinh chi phí.\n- Đọc trước tài liệu chuẩn bị cho dự án nhóm.",
+            "start": "08/10/2026",
+            "end": "08/10/2026",
+            "ref": "[AWS Console](https://cloudjourney.awsfcaj.com/3-optimize/)"
+          },
+          {
+            "day": "6",
+            "desc": "- **Họp nhóm & Chốt dự án:**\n- Tổ chức họp team (Brainstorming session).\n- Đánh giá tính khả thi (thời gian, kỹ năng, chi phí AWS Credit).\n- Thống nhất và chốt đề tài dự án thực tế để bắt đầu triển khai kiến trúc.",
+            "start": "09/10/2026",
+            "end": "09/10/2026",
+            "ref": "Thảo luận nhóm nội bộ"
+          }
+        ],
+        "achievements": "Thứ 2 - Thứ 4:\n- **Tư duy quản trị tài nguyên quy mô lớn (Governance):** Nắm vững cách phân loại và quản lý hàng nghìn tài nguyên rải rác thông qua AWS Resource Groups và Tags. Việc áp dụng đúng Tagging Strategy giúp tối ưu hóa việc phân tích chi phí (Cost Allocation) sau này.\n- **Bảo mật linh hoạt với ABAC (Attribute-Based Access Control):** Thay vì chỉ cấp quyền theo vai trò (Role), tôi đã biết cách sử dụng Tag làm điều kiện phân quyền IAM. Điều này giúp ngăn chặn việc kỹ sư dự án A vô tình thao tác xóa/sửa máy chủ EC2 của dự án B dù họ có cùng chức danh.\n- **Tự động hóa vận hành:** Hiểu được sức mạnh của AWS Systems Manager trong việc quản trị hàng loạt máy chủ (thực thi lệnh, vá lỗi tự động) mà không cần phải mở cổng SSH (Port 22), giúp gia tăng đáng kể tính bảo mật và hiệu suất vận hành.\nThứ 5 - Thứ 6:\n- **Kỷ luật tài chính (FinOps):** Tiếp tục duy trì thói quen kiểm tra và dọn dẹp sạch sẽ tài nguyên sau khi làm lab, đảm bảo bảo toàn số AWS Credits đang có cho dự án cuối khóa.\n- **Kỹ năng làm việc nhóm & Lên ý tưởng (Teamwork & Ideation):** Vận dụng kiến thức thực chiến từ các tuần trước và các buổi Talkshow để đánh giá rủi ro kỹ thuật. Team đã thống nhất được một đề tài dự án khả thi, giải quyết đúng \"nỗi đau\" (pain points) thực tế và sẵn sàng bước vào giai đoạn phác thảo kiến trúc (Architecture Design) vào tuần tới."
+      }
+    },
+    {
+      "weekNum": 5,
+      "en": {
+        "objectives": "- Completely resolve the security risks of opening Port 22 (SSH) to the Internet.\n- Establish a zero-trust, highly secure method to access servers (EC2) without relying on SSH Keys (`.pem`).\n- Automate the EC2 shutdown process after working hours via AWS Lambda and EventBridge to prevent AWS Credit exhaustion.\n- Configure automated alerts to Slack, helping the team monitor costs effortlessly.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Security Risk Research:\n- Evaluated threats of opening Inbound Port 22.\n- Discussed safe SSH Key management.",
+            "start": "10/12/2026",
+            "end": "10/12/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          },
+          {
+            "day": "Tue",
+            "desc": "- Securing EC2 Access:\n- Completely removed Port 22 from Security Groups.\n- Completed Session Manager secure access lab.",
+            "start": "10/13/2026",
+            "end": "10/13/2026",
+            "ref": "[Remote Server Access with Session Manager](https://000058.awsfcaj.com)"
+          },
+          {
+            "day": "Wed",
+            "desc": "- Solving FinOps Risks:\n- Re-organized dev EC2 instances for shutdown.\n- Applied the `AutoStop = True` tag.",
+            "start": "10/14/2026",
+            "end": "10/14/2026",
+            "ref": "[Resource Organization with Tags](https://000027.awsfcaj.com)"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Automation Setup:\n- Wrote Lambda (Boto3) code to stop tagged EC2s.\n- Scheduled the job using Amazon EventBridge.",
+            "start": "10/15/2026",
+            "end": "10/15/2026",
+            "ref": "[Serverless Automation with AWS Lambda](https://000022.awsfcaj.com)"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Slack Alert Configuration:\n- Created a Webhook from the team's Slack.\n- Pushed cleanup completion notifications.\n- Performed end-to-end workflow testing.",
+            "start": "10/16/2026",
+            "end": "10/16/2026",
+            "ref": "[Serverless Automation with AWS Lambda](https://000022.awsfcaj.com)"
+          }
+        ],
+        "achievements": "- Thoroughly resolved security risks related to EC2 server connections:\n* Completely eliminated vulnerabilities caused by exposing Port 22 (SSH) to the public internet.\n* Successfully prevented external Brute-force attack threats.\n* Removed the dependencies and leakage risks of sharing security key files (`.pem`) within the team.\n- Successfully established a secure server access method using AWS Systems Manager (SSM):\n* Configured and attached the IAM Role (`AmazonSSMManagedInstanceCore`) to EC2 instances.\n* Accessed the command-line interface directly via Session Manager on the AWS Console.\n* Ensured that all access actions are centrally managed via IAM with clear auditing (logging) capabilities.\n- Built a Serverless automation system for Cost Optimization (FinOps):\n* Applied a Tagging Strategy (using the `AutoStop = True` tag) to categorize servers intended for dev/test environments.\n* Programmed an AWS Lambda function (using Python/Boto3) to automatically scan and stop running servers after business hours.\n* Configured Amazon EventBridge to set up a cron job schedule that triggers the Lambda function automatically every night.\n- Established an automated monitoring and notification channel for Team Collaboration:\n* Successfully configured an API Webhook linked to the project's Slack channel.\n* Integrated the Webhook calling code into AWS Lambda to automatically push server cleanup status notifications.\n* Enabled all members to transparently monitor AWS Credit usage and rest assured that the system is safely shut down without needing to log into AWS."
+      },
+      "vi": {
+        "objectives": "- Giải quyết triệt để rủi ro bảo mật khi mở Port 22 (SSH) trên Internet.\n- Thiết lập phương thức truy cập máy chủ (EC2) an toàn tuyệt đối mà không cần dùng đến SSH Key (`.pem`).\n- Tự động hóa quy trình tắt EC2 sau giờ làm qua AWS Lambda và EventBridge để ngăn tình trạng cạn AWS Credit.\n- Cấu hình thông báo tự động (Alert) qua Slack giúp team giám sát chi phí.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Nghiên cứu rủi ro bảo mật:\n- Đánh giá nguy cơ từ việc mở Inbound Port 22.\n- Bàn luận cách quản lý SSH Key an toàn.",
+            "start": "12/10/2026",
+            "end": "12/10/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          },
+          {
+            "day": "3",
+            "desc": "- Bảo mật truy cập EC2:\n- Xóa bỏ hoàn toàn Port 22 trên Security Group.\n- Hoàn thành lab truy cập bằng Session Manager.",
+            "start": "13/10/2026",
+            "end": "13/10/2026",
+            "ref": "[Remote Server Access with Session Manager](https://000058.awsfcaj.com)"
+          },
+          {
+            "day": "4",
+            "desc": "- Giải quyết rủi ro tài chính (FinOps):\n- Quy hoạch lại các EC2 cần tự động tắt.\n- Gắn tag `AutoStop = True` để đánh dấu.",
+            "start": "14/10/2026",
+            "end": "14/10/2026",
+            "ref": "[Resource Organization with Tags](https://000027.awsfcaj.com)"
+          },
+          {
+            "day": "5",
+            "desc": "- Thiết lập tự động hóa:\n- Viết code Lambda (Boto3) quét và tắt EC2 có tag.\n- Hẹn giờ (cron job) bằng Amazon EventBridge.",
+            "start": "15/10/2026",
+            "end": "15/10/2026",
+            "ref": "[Serverless Automation with AWS Lambda](https://000022.awsfcaj.com)"
+          },
+          {
+            "day": "6",
+            "desc": "- Cấu hình cảnh báo Slack:\n- Tạo Webhook từ kênh Slack của team.\n- Đẩy thông báo hoàn tất dọn dẹp về Slack.\n- Test end-to-end toàn bộ luồng.",
+            "start": "16/10/2026",
+            "end": "16/10/2026",
+            "ref": "[Serverless Automation with AWS Lambda](https://000022.awsfcaj.com)"
+          }
+        ],
+        "achievements": "- Giải quyết triệt để rủi ro bảo mật liên quan đến kết nối máy chủ EC2:\n* Loại bỏ hoàn toàn lỗ hổng từ việc mở Port 22 (SSH) ra public internet.\n* Ngăn chặn thành công các nguy cơ bị tấn công Brute-force từ bên ngoài.\n* Loại bỏ sự phụ thuộc và rủi ro rò rỉ khi chia sẻ file khóa bảo mật (`.pem`) trong nhóm.\n- Thiết lập thành công phương thức truy cập máy chủ an toàn thông qua AWS Systems Manager (SSM):\n* Cấu hình và gán IAM Role (`AmazonSSMManagedInstanceCore`) cho các máy chủ EC2.\n* Truy cập trực tiếp bằng giao diện dòng lệnh thông qua Session Manager trên AWS Console.\n* Đảm bảo mọi thao tác truy cập đều được quản lý phân quyền tập trung qua IAM và có khả năng ghi log (Audit) rõ ràng.\n- Xây dựng hệ thống tự động hóa Serverless để tối ưu chi phí (FinOps):\n* Ứng dụng chiến lược Tagging (gắn tag `AutoStop = True`) để phân loại các máy chủ dành cho môi trường dev/test.\n* Lập trình hàm AWS Lambda (sử dụng Python/Boto3) để tự động tìm kiếm và tắt (stop) các máy chủ đang chạy ngoài giờ làm việc.\n* Cấu hình Amazon EventBridge để lên lịch biểu (cron job) kích hoạt hàm Lambda chạy tự động mỗi đêm.\n- Thiết lập kênh giám sát và thông báo tự động cho đội ngũ (Team Collaboration):\n* Cấu hình thành công API Webhook liên kết với kênh Slack của dự án.\n* Tích hợp code gọi Webhook vào AWS Lambda để tự động đẩy thông báo trạng thái dọn dẹp máy chủ.\n* Giúp toàn bộ thành viên theo dõi được chi phí AWS Credit minh bạch và an tâm hệ thống đã được tắt an toàn mà không cần đăng nhập vào AWS."
+      }
+    },
+    {
+      "weekNum": 6,
+      "en": {
+        "objectives": "- Research and implement AWS IAM Identity Center to establish centralized identity management for the project team.\n- Apply the principle of least privilege to securely grant access permissions tailored to each member's role.\n- Collaborate with the team to standardize the cloud workflow, ensuring robust security and strict cost control (AWS Credits).",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Project Kick-off:\n- Team sync to align on the AWS workflow.\n- Researched AWS IAM Identity Center and multi-account identity management architecture.",
+            "start": "10/19/2026",
+            "end": "10/19/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          },
+          {
+            "day": "Tue",
+            "desc": "- Centralized Identity Setup:\n- Configured AWS IAM Identity Center.\n- Created Users and allocated them into Groups matching team roles (e.g., AI_Dev, Backend, Admin).",
+            "start": "10/20/2026",
+            "end": "10/20/2026",
+            "ref": "[IAM Identity Center](https://000012.awsfcaj.com/)"
+          },
+          {
+            "day": "Wed",
+            "desc": "- Security Policy Configuration:\n- Explored and formulated Customer Managed Policies.\n- Granted access permissions based on the principle of least privilege for each group.",
+            "start": "10/21/2026",
+            "end": "10/21/2026",
+            "ref": "[IAM Identity Center](https://000012.awsfcaj.com/)"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Advanced Security & Automation:\n- Researched Time-based access control mechanisms.\n- Familiarized with IAM Identity Center Identity Store APIs using AWS CLI.",
+            "start": "10/22/2026",
+            "end": "10/22/2026",
+            "ref": "[IAM Identity Center](https://000012.awsfcaj.com/)"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Testing & FinOps Management:\n- Collaborated with the team to cross-test account permissions.\n- Carefully performed Resource Cleanup as warned in the Lab to prevent draining the team's AWS Credits.",
+            "start": "10/23/2026",
+            "end": "10/23/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          }
+        ],
+        "achievements": "- Mastered the architecture and successfully deployed AWS IAM Identity Center:\n* Understood the advantages of IAM Identity Center over traditional IAM for scalable management.\n* Established a centralized Identity Store, making the team's sign-in process (SSO) both convenient and secure.\n- Successfully applied core security principles to the actual project:\n* Clearly structured Users and Groups, ensuring members only have access to resources strictly necessary for their tasks (Least Privilege Principle).\n* Gained proficiency in defining Customer Managed Policies for more granular and flexible control compared to AWS managed policies.\n* Gained exposure to advanced techniques like Time-based access control.\n- Improved Team Collaboration and risk management workflows:\n* Provided the team with a standardized, secure shared environment that facilitates easy auditing of member actions.\n* Strictly adhered to the Resource Cleanup protocol post-testing, successfully safeguarding the project's AWS Credit budget for upcoming heavy AI model integrations."
+      },
+      "vi": {
+        "objectives": "- Nghiên cứu và triển khai AWS IAM Identity Center để quản lý định danh tập trung cho tổ chức/nhóm dự án.\n- Áp dụng nguyên tắc đặc quyền tối thiểu (Least Privilege) để cấp quyền truy cập an toàn cho từng thành viên trong team theo đúng vai trò.\n- Cùng nhóm dự án thống nhất quy trình làm việc trên môi trường Cloud, đảm bảo an toàn bảo mật và kiểm soát chặt chẽ chi phí (AWS Credit).",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Khởi động dự án nhóm:\n- Họp nhóm thống nhất luồng công việc trên AWS.\n- Nghiên cứu tổng quan về AWS IAM Identity Center và kiến trúc quản lý nhiều tài khoản.",
+            "start": "19/10/2026",
+            "end": "19/10/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          },
+          {
+            "day": "3",
+            "desc": "- Thiết lập danh tính trung tâm:\n- Cấu hình AWS IAM Identity Center.\n- Tạo Users và phân bổ vào các Groups tương ứng với vai trò của từng thành viên trong nhóm (VD: AI_Dev, Backend, Admin).",
+            "start": "20/10/2026",
+            "end": "20/10/2026",
+            "ref": "[IAM Identity Center](https://000012.awsfcaj.com/)"
+          },
+          {
+            "day": "4",
+            "desc": "- Cấu hình chính sách bảo mật:\n- Tìm hiểu và thiết lập Customer Managed Policies.\n- Cấp quyền truy cập dựa trên nguyên tắc đặc quyền tối thiểu (Least Privilege) cho từng nhóm.",
+            "start": "21/10/2026",
+            "end": "21/10/2026",
+            "ref": "[IAM Identity Center](https://000012.awsfcaj.com/)"
+          },
+          {
+            "day": "5",
+            "desc": "- Nâng cao bảo mật & Tự động hóa:\n- Nghiên cứu cơ chế Time-based access control (kiểm soát truy cập theo thời gian).\n- Làm quen với IAM Identity Center Identity Store APIs thông qua AWS CLI.",
+            "start": "22/10/2026",
+            "end": "22/10/2026",
+            "ref": "[IAM Identity Center](https://000012.awsfcaj.com/)"
+          },
+          {
+            "day": "6",
+            "desc": "- Kiểm thử & Quản trị chi phí (FinOps):\n- Phối hợp cùng nhóm test chéo quyền truy cập của các tài khoản.\n- Thực hiện Resource Cleanup (dọn dẹp tài nguyên) cẩn thận theo cảnh báo của bài Lab để tránh cạn kiệt AWS Credit của team.",
+            "start": "23/10/2026",
+            "end": "23/10/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          }
+        ],
+        "achievements": "- Nắm vững kiến trúc và triển khai thành công hệ thống AWS IAM Identity Center:\n* Hiểu rõ sự khác biệt và ưu điểm của IAM Identity Center so với IAM truyền thống trong việc quản lý quy mô lớn.\n* Xây dựng được kho lưu trữ danh tính (Identity Store) tập trung, giúp quá trình đăng nhập (SSO) của team tiện lợi và bảo mật hơn.\n- Áp dụng thành công các nguyên tắc bảo mật cốt lõi vào thực tế dự án:\n* Phân chia rõ ràng cấu trúc User và Group, đảm bảo mỗi thành viên chỉ có quyền can thiệp vào các tài nguyên cần thiết cho công việc (Nguyên tắc Least Privilege).\n* Biết cách tự định nghĩa các Customer Managed Policies để kiểm soát chi tiết và linh hoạt hơn so với các policy mặc định của AWS.\n* Tiếp cận được kỹ thuật giới hạn quyền truy cập theo thời gian (Time-based access control).\n- Cải thiện quy trình làm việc nhóm (Team Collaboration) và quản trị rủi ro:\n* Team đã có một môi trường làm việc chung chuẩn chỉ, an toàn và dễ dàng rà soát (audit) các thao tác của từng thành viên.\n* Tuân thủ nghiêm ngặt quy trình Resource Cleanup sau khi thử nghiệm, bảo vệ thành công ngân sách AWS Credit của nhóm chuẩn bị cho các đợt tích hợp mô hình AI nặng sắp tới."
+      }
+    },
+    {
+      "weekNum": 7,
+      "en": {
+        "objectives": "- Continue completing advanced lab exercises on The First Cloud Journey system, focusing on Databases, Content Delivery Networks (CDN), and Infrastructure as Code (IaC).\n- Kick off the implementation phase for the FCAJ Buildrathon project with the team.\n- Integrate the learned Serverless and AI/ML services into the project's actual architecture.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Project Kickoff & Database Lab:\n- Team meeting to finalize the Serverless architecture design.\n- Practiced NoSQL Database lab (Creating tables, configuring Primary/Sort keys).",
+            "start": "10/26/2026",
+            "end": "10/26/2026",
+            "ref": "[NoSQL Database Essentials with Amazon DynamoDB](https://000060.awsfcaj.com)"
+          },
+          {
+            "day": "Tue",
+            "desc": "- Content Delivery Lab:\n- Learned to host static websites and accelerate page loads using a CDN.\n- Completed the Amazon CloudFront setup in combination with S3.",
+            "start": "10/27/2026",
+            "end": "10/27/2026",
+            "ref": "[Content Delivery with Amazon CloudFront](https://000094.awsfcaj.com)"
+          },
+          {
+            "day": "Wed",
+            "desc": "- Infrastructure as Code (IaC) Lab:\n- Learned how to automate infrastructure deployment via templates (YAML/JSON).\n- Completed the resource provisioning lab using AWS CloudFormation.",
+            "start": "10/28/2026",
+            "end": "10/28/2026",
+            "ref": "[Infrastructure as Code with AWS CloudFormation](https://000037.awsfcaj.com)"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Team Project Implementation (Backend):\n- Collaborated on writing AWS Lambda code for business logic.\n- Connected API Gateway with Lambda and stored test data in DynamoDB.",
+            "start": "10/29/2026",
+            "end": "10/29/2026",
+            "ref": "Internal Team Docs & [AWS CLI](https://000011.awsfcaj.com)"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Team Project Implementation (AI & Testing):\n- Integrated Generative AI models (Amazon Bedrock) into the workflow.\n- Conducted end-to-end testing, debugged IAM permissions, and fixed API CORS issues.",
+            "start": "10/30/2026",
+            "end": "10/30/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          }
+        ],
+        "achievements": "- Mastered knowledge and practical skills through specialized lab exercises:\n* Understood the operational mechanism and optimal table design (Partition Key/Sort Key) in NoSQL database management using Amazon DynamoDB.\n* Successfully set up a static content delivery network (Amazon CloudFront) to reduce latency for the Frontend application.\n* Became familiar with Infrastructure as Code (IaC) methodologies using AWS CloudFormation, enabling automated resource creation instead of manual Console configuration.\n- Accelerated the FCAJ Buildrathon project progress with the team:\n* Successfully translated the Architecture Diagram into actual resources deployed on the AWS environment.\n* Seamlessly integrated the Serverless trio (API Gateway - Lambda - DynamoDB) to handle the project's Backend logic.\n* Effectively resolved issues arising during system integration, specifically challenges related to authentication (IAM Roles) and communication with AI services (Amazon Bedrock).\n* Enhanced teamwork skills, efficient task delegation, and cross-debugging collaboration among members."
+      },
+      "vi": {
+        "objectives": "- Tiếp tục hoàn thành các bài lab nâng cao trên hệ thống The First Cloud Journey, tập trung vào Cơ sở dữ liệu (Database), Phân phối nội dung (CDN) và Triển khai hạ tầng dưới dạng code (IaC).\n- Bắt tay vào giai đoạn thực thi (Implementation) cho dự án FCAJ Buildrathon cùng nhóm.\n- Tích hợp các dịch vụ Serverless và AI/ML đã học vào kiến trúc thực tế của dự án.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Khởi động dự án & Thực hành Database:\n- Họp nhóm chốt lại bản thiết kế kiến trúc Serverless cho dự án.\n- Thực hành lab về Cơ sở dữ liệu NoSQL (Tạo bảng, thiết lập khóa chính/khóa phân loại).",
+            "start": "26/10/2026",
+            "end": "26/10/2026",
+            "ref": "[NoSQL Database Essentials with Amazon DynamoDB](https://000060.awsfcaj.com)"
+          },
+          {
+            "day": "3",
+            "desc": "- Thực hành Phân phối nội dung:\n- Tìm hiểu cách lưu trữ website tĩnh và tăng tốc độ tải trang bằng CDN.\n- Hoàn thành lab thiết lập Amazon CloudFront kết hợp với S3.",
+            "start": "27/10/2026",
+            "end": "27/10/2026",
+            "ref": "[Content Delivery with Amazon CloudFront](https://000094.awsfcaj.com)"
+          },
+          {
+            "day": "4",
+            "desc": "- Thực hành Infrastructure as Code (IaC):\n- Tìm hiểu cách tự động hóa triển khai hạ tầng qua các file template (YAML/JSON).\n- Hoàn thành bài lab khởi tạo tài nguyên bằng AWS CloudFormation.",
+            "start": "28/10/2026",
+            "end": "28/10/2026",
+            "ref": "[Infrastructure as Code with AWS CloudFormation](https://000037.awsfcaj.com)"
+          },
+          {
+            "day": "5",
+            "desc": "- Triển khai dự án nhóm (Backend):\n- Cùng team viết code AWS Lambda xử lý logic dự án.\n- Kết nối API Gateway với Lambda và lưu trữ dữ liệu test xuống DynamoDB.",
+            "start": "29/10/2026",
+            "end": "29/10/2026",
+            "ref": "Tài liệu nội bộ nhóm & [AWS CLI](https://000011.awsfcaj.com)"
+          },
+          {
+            "day": "6",
+            "desc": "- Triển khai dự án nhóm (Tích hợp AI & Testing):\n- Cùng nhóm tích hợp mô hình Generative AI (Amazon Bedrock) vào luồng xử lý.\n- Test end-to-end toàn bộ kiến trúc, debug các lỗi liên quan đến quyền IAM và fix lỗi CORS của API.",
+            "start": "30/10/2026",
+            "end": "30/10/2026",
+            "ref": "[AWS Study Group](https://cloudjourney.awsfcaj.com/)"
+          }
+        ],
+        "achievements": "- Nắm vững kiến thức và kỹ năng thực hành qua các bài lab chuyên sâu:\n* Hiểu rõ cơ chế hoạt động và cách thiết kế bảng tối ưu (Partition Key/Sort Key) trong hệ quản trị cơ sở dữ liệu NoSQL với Amazon DynamoDB.\n* Thiết lập thành công hệ thống phân phối nội dung tĩnh (Amazon CloudFront) để giảm độ trễ (latency) cho ứng dụng Frontend.\n* Làm quen với phương pháp triển khai hạ tầng dưới dạng mã (IaC) thông qua AWS CloudFormation, giúp tự động hóa quá trình tạo tài nguyên thay vì click thủ công trên Console.\n- Đẩy mạnh tiến độ dự án FCAJ Buildrathon cùng team:\n* Chuyển hóa thành công bản vẽ kiến trúc (Architecture Diagram) thành các tài nguyên thực tế trên môi trường AWS.\n* Tích hợp mượt mà bộ ba Serverless (API Gateway - Lambda - DynamoDB) để xử lý logic Backend cho dự án.\n* Khắc phục thành công các lỗi phát sinh trong quá trình ghép nối hệ thống, đặc biệt là các vấn đề liên quan đến xác thực (IAM Roles) và giao tiếp giữa các dịch vụ AI (Amazon Bedrock).\n* Nâng cao kỹ năng làm việc nhóm (Teamwork), phân chia task hiệu quả và phối hợp debug chéo giữa các thành viên."
+      }
+    },
+    {
+      "weekNum": 8,
+      "en": {
+        "objectives": "- Practice right-sizing an Amazon EC2 instance through the \"CHOOSE THE CORRECT EC2 SIZE\" workshop[cite: 6].\n- Learn how to collect performance data using the CloudWatch Agent[cite: 6].\n- Utilize AWS Compute Optimizer and Cost Optimization Hub to analyze real utilization data and receive the best configuration recommendations[cite: 6].",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Review lab documentation from the FCAJ system.\n- Create an IAM Role for the Amazon CloudWatch Agent.\n- Attach the IAM role to the EC2 instance.",
+            "start": "11/02/2026",
+            "end": "11/02/2026",
+            "ref": "<https://000032.awsfcaj.com/2-create-iam-role/>\n<https://000032.awsfcaj.com/3-attach-iam-role/>"
+          },
+          {
+            "day": "Tue",
+            "desc": "- Get acquainted with Amazon CloudWatch.\n- Install the CloudWatch Agent on the EC2 instance to collect CPU and memory metrics.",
+            "start": "11/03/2026",
+            "end": "11/03/2026",
+            "ref": "<https://000032.awsfcaj.com/4-cloudwatch-intro/>\n<https://000032.awsfcaj.com/5-install-cloudwatch-agent/>"
+          },
+          {
+            "day": "Wed",
+            "desc": "- Review updated EC2 information.\n- Review EC2 right-sizing recommendations in the Cost Optimization Hub based on actual data.",
+            "start": "11/04/2026",
+            "end": "11/04/2026",
+            "ref": "<https://000032.awsfcaj.com/6-ec2-updated-rec/>"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Learn Right-sizing best practices for Amazon EC2.",
+            "start": "11/05/2026",
+            "end": "11/05/2026",
+            "ref": "<https://000032.awsfcaj.com/7-ec2-rs-best-practices/>"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Optimize configuration for compute based on AWS Compute Optimizer recommendations.\n- Clean up resources to avoid charges outside the Free Tier.",
+            "start": "11/06/2026",
+            "end": "11/06/2026",
+            "ref": "<https://000032.awsfcaj.com/>"
+          }
+        ],
+        "achievements": "- Successfully launched a Free Tier eligible EC2 instance (t2.micro or t3.micro)[cite: 6].\n- Successfully created and attached an IAM Role, configuring permissions for the Amazon CloudWatch Agent to operate on EC2.\n- Installed and configured the CloudWatch Agent to accurately collect CPU and memory metrics[cite: 6].\n- Grasped how to use AWS Compute Optimizer together with Cost Optimization Hub to receive concrete recommendations, based on real utilization data, on the best instance type for the workload[cite: 6].\n- Understood Right-sizing best practices for Amazon EC2 to optimize costs without impacting system performance.\n- Completed the entire workshop within the Free Tier limits (using EC2, CloudWatch free tier, and free services like Compute Optimizer) and properly cleaned up resources (terminated the EC2 instance) after practice[cite: 6]."
+      },
+      "vi": {
+        "objectives": "- Thực hành tối ưu hóa kích thước (right-sizing) cho máy chủ ảo Amazon EC2 thông qua workshop \"CHOOSE THE CORRECT EC2 SIZE\"[cite: 6].\n- Học cách thu thập dữ liệu hiệu suất bằng CloudWatch Agent[cite: 6].\n- Sử dụng AWS Compute Optimizer và Cost Optimization Hub để phân tích dữ liệu thực tế và nhận đề xuất cấu hình phù hợp nhất[cite: 6].",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Đọc hiểu tài liệu lab từ hệ thống FCAJ.\n- Khởi tạo IAM Role cho Amazon CloudWatch Agent.\n- Gắn IAM Role vào EC2 instance.",
+            "start": "02/11/2026",
+            "end": "02/11/2026",
+            "ref": "<https://000032.awsfcaj.com/2-create-iam-role/>\n<https://000032.awsfcaj.com/3-attach-iam-role/>"
+          },
+          {
+            "day": "3",
+            "desc": "- Làm quen với dịch vụ Amazon CloudWatch.\n- Cài đặt CloudWatch Agent lên EC2 instance để thu thập CPU và memory metrics.",
+            "start": "03/11/2026",
+            "end": "03/11/2026",
+            "ref": "<https://000032.awsfcaj.com/4-cloudwatch-intro/>\n<https://000032.awsfcaj.com/5-install-cloudwatch-agent/>"
+          },
+          {
+            "day": "4",
+            "desc": "- Cập nhật và kiểm tra thông tin EC2.\n- Xem xét các đề xuất right-sizing (tối ưu kích thước) cho EC2 trong Cost Optimization Hub dựa trên dữ liệu thực tế.",
+            "start": "04/11/2026",
+            "end": "04/11/2026",
+            "ref": "<https://000032.awsfcaj.com/6-ec2-updated-rec/>"
+          },
+          {
+            "day": "5",
+            "desc": "- Tìm hiểu các Best Practices (thực hành tốt nhất) khi thực hiện right-sizing cho Amazon EC2.",
+            "start": "05/11/2026",
+            "end": "05/11/2026",
+            "ref": "<https://000032.awsfcaj.com/7-ec2-rs-best-practices/>"
+          },
+          {
+            "day": "6",
+            "desc": "- Tối ưu hóa cấu hình tính toán dựa trên các đề xuất từ AWS Compute Optimizer.\n- Dọn dẹp tài nguyên (Clean up resources) để tránh phát sinh phí ngoài Free Tier.",
+            "start": "06/11/2026",
+            "end": "06/11/2026",
+            "ref": "<https://000032.awsfcaj.com/>"
+          }
+        ],
+        "achievements": "- Khởi chạy thành công EC2 instance trong giới hạn Free Tier (t2.micro hoặc t3.micro)[cite: 6].\n- Tạo và gắn thành công IAM Role, cấu hình cấp quyền cho Amazon CloudWatch Agent hoạt động trên EC2.\n- Cài đặt và cấu hình CloudWatch Agent để thu thập chính xác các thông số về CPU và bộ nhớ (memory metrics)[cite: 6].\n- Nắm bắt cách sử dụng AWS Compute Optimizer kết hợp với Cost Optimization Hub để nhận được các đề xuất cụ thể, dựa trên dữ liệu thực tế, về loại EC2 instance phù hợp nhất với khối lượng công việc (workload)[cite: 6].\n- Hiểu rõ các Best Practices trong việc Right-sizing (chọn đúng kích thước) cho Amazon EC2 nhằm tối ưu hóa chi phí mà không làm giảm hiệu năng hệ thống.\n- Hoàn thành toàn bộ workshop trong giới hạn tài khoản Free Tier (sử dụng EC2, CloudWatch free tier và các dịch vụ miễn phí như Compute Optimizer) và dọn dẹp tài nguyên (terminate EC2) đúng cách sau khi thực hành[cite: 6]."
+      }
+    },
+    {
+      "weekNum": 9,
+      "en": {
+        "objectives": "- Learn how to deploy applications on Docker utilizing AWS services including EC2, RDS, and Amazon ECR.\n- Grasp the process of network configuration (VPC) and setting up Security Groups to ensure database and application security.\n- Containerize the application, push the image to a registry, and use Docker Compose for deployment.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Read the overview of Docker application deployment architecture on AWS.\n- Practice running the application using Docker on the local environment (Deploy on Local).",
+            "start": "11/09/2026",
+            "end": "11/09/2026",
+            "ref": "<https://000015.awsfcaj.com/1-introduction/>\n<https://000015.awsfcaj.com/2-deploy-local/>"
+          },
+          {
+            "day": "Tue",
+            "desc": "- Prepare the network environment (VPC, Subnets, Security Groups).\n- Launch and configure the Amazon RDS database instance.",
+            "start": "11/10/2026",
+            "end": "11/10/2026",
+            "ref": "<https://000015.awsfcaj.com/3-preparation/>\n<https://000015.awsfcaj.com/4-configure-rds/>"
+          },
+          {
+            "day": "Wed",
+            "desc": "- Launch and configure the Amazon EC2 instance (install the Docker environment).\n- Deploy the application directly using a Docker Image on EC2, connecting to RDS.",
+            "start": "11/11/2026",
+            "end": "11/11/2026",
+            "ref": "<https://000015.awsfcaj.com/5-configure-ec2/>\n<https://000015.awsfcaj.com/6-docker-image/>"
+          },
+          {
+            "day": "Thu",
+            "desc": "- Practice writing and deploying multi-container applications using Docker Compose on EC2.\n- Package and push the Docker Image to Amazon Elastic Container Registry (Push Image).",
+            "start": "11/12/2026",
+            "end": "11/12/2026",
+            "ref": "<https://000015.awsfcaj.com/7-docker-compose/>\n<https://000015.awsfcaj.com/8-push-image/>"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Review and verify the entire system.\n- Clean up resources (EC2, RDS, ECR) to avoid unexpected AWS charges.",
+            "start": "11/13/2026",
+            "end": "11/13/2026",
+            "ref": "<https://000015.awsfcaj.com/9-clean-up/>"
+          }
+        ],
+        "achievements": "- Clearly understood the deployment flow of a containerized application (using Docker) onto AWS infrastructure.\n- Successfully launched and configured Amazon RDS, ensuring secure connections from EC2 through proper Security Group setup.\n- Learned how to set up the Docker environment on Amazon EC2 and run standalone applications using Docker Images.\n- Proficiently used Docker Compose to manage and deploy multi-container/complex applications on EC2.\n- Mastered the process of securely pushing and storing Docker Images on Amazon ECR.\n- Complied with cost management principles by thoroughly cleaning up resources (terminating EC2, deleting RDS & ECR repositories) after completing the lab."
+      },
+      "vi": {
+        "objectives": "- Học cách triển khai ứng dụng trên Docker kết hợp với các dịch vụ AWS bao gồm EC2, RDS và Amazon ECR.\n- Nắm bắt quy trình cấu hình mạng (VPC) và thiết lập Security Groups để đảm bảo an toàn cho cơ sở dữ liệu và ứng dụng.\n- Đóng gói ứng dụng, đẩy (push) image lên kho lưu trữ và sử dụng Docker Compose để triển khai.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Đọc tổng quan về kiến trúc triển khai ứng dụng Docker trên AWS.\n- Thực hành chạy thử ứng dụng bằng Docker ở môi trường máy trạm (Deploy on Local).",
+            "start": "09/11/2026",
+            "end": "09/11/2026",
+            "ref": "<https://000015.awsfcaj.com/1-introduction/>\n<https://000015.awsfcaj.com/2-deploy-local/>"
+          },
+          {
+            "day": "3",
+            "desc": "- Chuẩn bị môi trường mạng (VPC, Subnet, Security Groups).\n- Khởi tạo và cấu hình cơ sở dữ liệu Amazon RDS (Launch RDS Instance).",
+            "start": "10/11/2026",
+            "end": "10/11/2026",
+            "ref": "<https://000015.awsfcaj.com/3-preparation/>\n<https://000015.awsfcaj.com/4-configure-rds/>"
+          },
+          {
+            "day": "4",
+            "desc": "- Khởi chạy và cấu hình Amazon EC2 instance (cài đặt Docker môi trường).\n- Triển khai ứng dụng chạy trực tiếp bằng Docker Image trên EC2 kết nối với RDS.",
+            "start": "11/11/2026",
+            "end": "11/11/2026",
+            "ref": "<https://000015.awsfcaj.com/5-configure-ec2/>\n<https://000015.awsfcaj.com/6-docker-image/>"
+          },
+          {
+            "day": "5",
+            "desc": "- Thực hành viết và triển khai ứng dụng nhiều thành phần bằng Docker Compose trên EC2.\n- Đóng gói và đẩy Docker Image lên Amazon Elastic Container Registry (Push Image).",
+            "start": "12/11/2026",
+            "end": "12/11/2026",
+            "ref": "<https://000015.awsfcaj.com/7-docker-compose/>\n<https://000015.awsfcaj.com/8-push-image/>"
+          },
+          {
+            "day": "6",
+            "desc": "- Kiểm tra, rà soát lại toàn bộ hệ thống.\n- Dọn dẹp tài nguyên (Clean up resources) như EC2, RDS, ECR để tránh phát sinh chi phí không mong muốn.",
+            "start": "13/11/2026",
+            "end": "13/11/2026",
+            "ref": "<https://000015.awsfcaj.com/9-clean-up/>"
+          }
+        ],
+        "achievements": "- Hiểu rõ luồng triển khai một ứng dụng containerize (đóng gói bằng Docker) lên hạ tầng AWS.\n- Khởi tạo và cấu hình thành công Amazon RDS, đảm bảo kết nối an toàn từ EC2 thông qua việc thiết lập Security Groups chuẩn xác.\n- Biết cách thiết lập môi trường Docker trên Amazon EC2 và chạy ứng dụng độc lập bằng Docker Image.\n- Sử dụng thành thạo Docker Compose để quản lý và triển khai các ứng dụng đa luồng/phức tạp trên EC2.\n- Nắm được quy trình đẩy (push) và lưu trữ Docker Image một cách bảo mật trên Amazon ECR.\n- Tuân thủ nguyên tắc quản lý chi phí bằng cách dọn dẹp sạch sẽ tài nguyên (terminate EC2, delete RDS & ECR repositories) sau khi hoàn thành bài lab."
+      }
+    },
+    {
+      "weekNum": 10,
+      "en": {
+        "objectives": "- Set up an automated CI/CD (Continuous Integration/Continuous Deployment) pipeline for containers running on Amazon Elastic Container Service (ECS).\n- Integrate and compare CI/CD deployment across multiple platforms, including GitLab, GitHub Actions, and AWS CodeBuild.\n- Apply advanced AWS monitoring and logging tools to continuously track the performance and health of containerized applications.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Read the overview of CI/CD deployment architecture with ECS Containers.\n- Prepare the environment, resources, and initial configuration for ECS (Preparation).",
+            "start": "11/16/2026",
+            "end": "11/16/2026",
+            "ref": "<https://000017.awsfcaj.com/1-introduction/>\n<https://000017.awsfcaj.com/2-preparation/>"
+          },
+          {
+            "day": "Tue",
+            "desc": "- **CI/CD Deployment Practice (Part 1):**\n- Set up automated CI/CD deployment with GitLab.\n- Set up automated CI/CD deployment with GitHub Actions.",
+            "start": "11/17/2026",
+            "end": "11/17/2026",
+            "ref": "<https://000017.awsfcaj.com/3-cicd-gitlab/>\n<http://000017.awsfcaj.com/4-cicd-github/>"
+          },
+          {
+            "day": "Wed",
+            "desc": "- **CI/CD Deployment Practice (Part 2):**\n- Implement CI/CD deployment using the native AWS CodeBuild service.",
+            "start": "11/18/2026",
+            "end": "11/18/2026",
+            "ref": "<https://000017.awsfcaj.com/5-cicd-codebuild/>"
+          },
+          {
+            "day": "Thu",
+            "desc": "- **Monitoring and Logging:**\n- Monitor application performance with Container Insights (CloudWatch).\n- Configure custom log routing with FireLens.",
+            "start": "11/19/2026",
+            "end": "11/19/2026",
+            "ref": "<https://000017.awsfcaj.com/6-monitoring-with-container-insights/>\n<https://000017.awsfcaj.com/7-logs-router-with-firelens/>"
+          },
+          {
+            "day": "Fri",
+            "desc": "- Verify the stability of the newly established CI/CD pipelines.\n- Clean up resources created during the lab to optimize AWS costs.",
+            "start": "11/20/2026",
+            "end": "11/20/2026",
+            "ref": "<https://000017.awsfcaj.com/8-clean-up/>"
+          }
+        ],
+        "achievements": "- Clearly understood the role and mechanics of a CI/CD pipeline in automating the deployment of code to Amazon ECS, significantly reducing manual errors and accelerating release cycles.\n- Successfully established and understood the differences in configuring CI/CD pipelines across three popular tools: GitLab, GitHub Actions, and AWS CodeBuild.\n- Enabled and proficiently utilized CloudWatch Container Insights to collect, aggregate, and summarize metrics and logs from containerized applications.\n- Successfully deployed AWS FireLens as a custom log router, enabling flexible management and distribution of ECS task logs.\n- Strictly followed cost management practices by thoroughly reviewing and cleaning up AWS resources after completing the lab series."
+      },
+      "vi": {
+        "objectives": "- Thiết lập quy trình CI/CD (Continuous Integration/Continuous Deployment) tự động hóa cho các container chạy trên dịch vụ Amazon Elastic Container Service (ECS).\n- Tích hợp và so sánh việc triển khai CI/CD trên nhiều nền tảng khác nhau bao gồm: GitLab, GitHub Actions và AWS CodeBuild.\n- Áp dụng các công cụ giám sát (monitoring) và quản lý log nâng cao của AWS để theo dõi hiệu suất và trạng thái của ứng dụng container.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Đọc tổng quan về kiến trúc triển khai CI/CD với ECS Container.\n- Chuẩn bị môi trường, tài nguyên và cấu hình ban đầu cho ECS (Preparation).",
+            "start": "16/11/2026",
+            "end": "16/11/2026",
+            "ref": "<https://000017.awsfcaj.com/1-introduction/>\n<https://000017.awsfcaj.com/2-preparation/>"
+          },
+          {
+            "day": "3",
+            "desc": "- **Thực hành triển khai CI/CD (Phần 1):**\n- Thiết lập luồng CI/CD tự động bằng GitLab.\n- Thiết lập luồng CI/CD tự động bằng GitHub Actions.",
+            "start": "17/11/2026",
+            "end": "17/11/2026",
+            "ref": "<https://000017.awsfcaj.com/3-cicd-gitlab/>\n<http://000017.awsfcaj.com/4-cicd-github/>"
+          },
+          {
+            "day": "4",
+            "desc": "- **Thực hành triển khai CI/CD (Phần 2):**\n- Triển khai CI/CD sử dụng dịch vụ native của AWS là CodeBuild.",
+            "start": "18/11/2026",
+            "end": "18/11/2026",
+            "ref": "<https://000017.awsfcaj.com/5-cicd-codebuild/>"
+          },
+          {
+            "day": "5",
+            "desc": "- **Giám sát và Quản lý Log:**\n- Theo dõi hiệu suất ứng dụng container bằng Container Insights (CloudWatch).\n- Cấu hình bộ định tuyến log (Logs Router) với Firelens.",
+            "start": "19/11/2026",
+            "end": "19/11/2026",
+            "ref": "<https://000017.awsfcaj.com/6-monitoring-with-container-insights/>\n<https://000017.awsfcaj.com/7-logs-router-with-firelens/>"
+          },
+          {
+            "day": "6",
+            "desc": "- Kiểm tra tính ổn định của các luồng CI/CD vừa thiết lập.\n- Dọn dẹp tài nguyên (Clean up resources) đã tạo trong quá trình lab để tối ưu chi phí.",
+            "start": "20/11/2026",
+            "end": "20/11/2026",
+            "ref": "<https://000017.awsfcaj.com/8-clean-up/>"
+          }
+        ],
+        "achievements": "- Hiểu rõ vai trò và cách thức hoạt động của luồng CI/CD trong việc tự động hóa quá trình triển khai mã nguồn lên Amazon ECS, giúp giảm thiểu lỗi thủ công và tăng tốc độ phát hành tính năng mới.\n- Thiết lập thành công và nắm được sự khác biệt khi cấu hình CI/CD pipelines trên 3 công cụ phổ biến: GitLab, GitHub Actions và AWS CodeBuild.\n- Bật và sử dụng thành thạo CloudWatch Container Insights để thu thập, tổng hợp và tóm tắt các số liệu đo lường, log của ứng dụng container.\n- Triển khai thành công AWS FireLens làm bộ định tuyến log tùy chỉnh, giúp quản lý và phân phối log của các ECS task một cách linh hoạt.\n- Thực hiện tốt việc rà soát và dọn dẹp tài nguyên AWS sau khi hoàn thành chuỗi bài thực hành."
+      }
+    },
+    {
+      "weekNum": 11,
+      "en": {
+        "objectives": "- Deep dive into Cost Optimization strategies (FinOps) on AWS infrastructure.\n- Clearly distinguish between resource commitment models: Savings Plans and Reserved Instances.\n- Practice analyzing cost data and making informed decisions on purchasing appropriate savings plans for Compute and Database workloads.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Read the overview of AWS cost optimization strategies.\n- Understand the concepts and operational mechanics of AWS Savings Plans.",
+            "start": "11/23/2026",
+            "end": "11/23/2026",
+            "ref": "<https://000042.awsfcaj.com/>\n<https://000042.awsfcaj.com/1-what-is-savings-plan/>"
+          },
+          {
+            "day": "Tue",
+            "desc": "- **Savings Plan Analysis & Purchase:**\n- Utilize AWS Cost Explorer to review Savings Plan recommendations based on usage.\n- Walk through the simulated process of purchasing a Savings Plan.",
+            "start": "11/24/2026",
+            "end": "11/24/2026",
+            "ref": "<https://000042.awsfcaj.com/2-savings-plan-recommendation/>\n<https://000042.awsfcaj.com/3-purchase-saving-plan/>"
+          },
+          {
+            "day": "Wed",
+            "desc": "- **Reserved Instances (Compute):**\n- Learn about the resource reservation model for virtual servers (Amazon EC2 Reserved Instances).\n- Compare the pros, cons, and flexibility between Reserved Instances and Savings Plans.",
+            "start": "11/25/2026",
+            "end": "11/25/2026",
+            "ref": "<https://000042.awsfcaj.com/4-reserved-instance/>"
+          },
+          {
+            "day": "Thu",
+            "desc": "- **Reserved Instances (Database):**\n- Explore cost optimization strategies for databases using Amazon RDS Reserved DB Instances.",
+            "start": "11/26/2026",
+            "end": "11/26/2026",
+            "ref": "<https://000042.awsfcaj.com/5-reserved-db-instance/>"
+          },
+          {
+            "day": "Fri",
+            "desc": "- **AWS Cost Management:**\n- Explore advanced cost control tools, budget alerts (AWS Budgets), and Cost Anomaly Detection.\n- Summarize FinOps best practices.",
+            "start": "11/27/2026",
+            "end": "11/27/2026",
+            "ref": "<https://000034.awsfcaj.com/>"
+          }
+        ],
+        "achievements": "- Mastered AWS pricing models and how to establish an effective cost optimization strategy (FinOps) for the project.\n- Clearly understood the core differences in flexibility and commitment levels between Compute Savings Plans, EC2 Instance Savings Plans, and Standard/Convertible Reserved Instances.\n- Learned how to leverage AWS Cost Explorer to analyze historical usage data and accurately receive automated cost-saving recommendations from AWS.\n- Understood how to apply the Reserved DB Instances model to significantly reduce Amazon RDS maintenance costs compared to On-Demand pricing.\n- Reinforced the Cost Optimization Pillar mindset from the AWS Well-Architected Framework, directly applying it to optimize the infrastructure of the FCAJ project."
+      },
+      "vi": {
+        "objectives": "- Tìm hiểu chuyên sâu về các chiến lược tối ưu hóa chi phí (FinOps) trên hạ tầng AWS.\n- Phân biệt rõ ràng các mô hình cam kết sử dụng tài nguyên: Savings Plans và Reserved Instances.\n- Thực hành phân tích dữ liệu chi phí và đưa ra quyết định mua gói tiết kiệm phù hợp cho Compute và Database.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Đọc tổng quan về chiến lược tối ưu hóa chi phí trên AWS.\n- Tìm hiểu khái niệm và cơ chế hoạt động của AWS Savings Plans.",
+            "start": "23/11/2026",
+            "end": "23/11/2026",
+            "ref": "<https://000042.awsfcaj.com/>\n<https://000042.awsfcaj.com/1-what-is-savings-plan/>"
+          },
+          {
+            "day": "3",
+            "desc": "- **Phân tích và Đăng ký Savings Plan:**\n- Sử dụng AWS Cost Explorer để xem các đề xuất (Recommendations) về Savings Plan.\n- Thực hành quy trình mô phỏng các bước mua (Purchase) Savings Plan.",
+            "start": "24/11/2026",
+            "end": "24/11/2026",
+            "ref": "<https://000042.awsfcaj.com/2-savings-plan-recommendation/>\n<https://000042.awsfcaj.com/3-purchase-saving-plan/>"
+          },
+          {
+            "day": "4",
+            "desc": "- **Reserved Instances (Compute):**\n- Tìm hiểu mô hình đặt trước tài nguyên cho máy chủ ảo (Amazon EC2 Reserved Instances).\n- So sánh ưu nhược điểm và tính linh hoạt giữa Reserved Instances và Savings Plans.",
+            "start": "25/11/2026",
+            "end": "25/11/2026",
+            "ref": "<https://000042.awsfcaj.com/4-reserved-instance/>"
+          },
+          {
+            "day": "5",
+            "desc": "- **Reserved Instances (Database):**\n- Tìm hiểu chiến lược tối ưu hóa chi phí cho cơ sở dữ liệu với Amazon RDS Reserved DB Instances.",
+            "start": "26/11/2026",
+            "end": "26/11/2026",
+            "ref": "<https://000042.awsfcaj.com/5-reserved-db-instance/>"
+          },
+          {
+            "day": "6",
+            "desc": "- **AWS Cost Management:**\n- Khám phá thêm các công cụ kiểm soát chi phí chuyên sâu, cảnh báo ngân sách (AWS Budgets) và phát hiện bất thường (Cost Anomaly Detection).\n- Tổng kết các phương pháp thực hành tốt nhất (Best Practices) về FinOps.",
+            "start": "27/11/2026",
+            "end": "27/11/2026",
+            "ref": "<https://000034.awsfcaj.com/>"
+          }
+        ],
+        "achievements": "- Nắm vững các mô hình tính phí của AWS và cách thiết lập chiến lược tối ưu hóa chi phí (FinOps) hiệu quả cho dự án.\n- Hiểu rõ sự khác biệt cốt lõi về tính linh hoạt và mức độ cam kết giữa Compute Savings Plans, EC2 Instance Savings Plans và Standard/Convertible Reserved Instances.\n- Biết cách tận dụng AWS Cost Explorer để phân tích lịch sử sử dụng tài nguyên (historical usage) và nhận các đề xuất tiết kiệm chi phí tự động từ AWS một cách chính xác.\n- Nắm được cách áp dụng mô hình Reserved DB Instances để giảm thiểu đáng kể chi phí duy trì cơ sở dữ liệu Amazon RDS so với mức giá On-Demand.\n- Củng cố tư duy thiết kế kiến trúc tiết kiệm chi phí (Cost Optimization Pillar) trong AWS Well-Architected Framework, áp dụng trực tiếp để tối ưu hóa hạ tầng của đồ án FCAJ."
+      }
+    },
+    {
+      "weekNum": 12,
+      "en": {
+        "objectives": "- Practice auditing, extracting, and performing in-depth Cost and Usage Analysis on AWS.\n- Clean up all unnecessary lab resources to optimize project costs.\n- Collaborate with team members to finalize the final internship project and prepare for the final presentation and evaluation.",
+        "tasks": [
+          {
+            "day": "Mon",
+            "desc": "- Read the overview of the Cost Analysis lab.\n- Prepare the environment, resources, and establish the prerequisites for the workshop.",
+            "start": "11/30/2026",
+            "end": "11/30/2026",
+            "ref": "<https://000040.awsfcaj.com/>\n<https://000040.awsfcaj.com/1-introduce/>\n<https://000040.awsfcaj.com/2-prerequiste/>"
+          },
+          {
+            "day": "Tue",
+            "desc": "- **Cost and Usage Analysis Practice:**\n- Deep dive into billing data, break down costs by service, and evaluate resource utilization efficiency.",
+            "start": "12/01/2026",
+            "end": "12/01/2026",
+            "ref": "<https://000040.awsfcaj.com/3-costandusageanalysis/>"
+          },
+          {
+            "day": "Wed",
+            "desc": "- Clean up lab resources to prevent any unexpected charges.\n- Conduct a team meeting to align on the final action items for the internship project (FCAJ Buildrathon).",
+            "start": "12/02/2026",
+            "end": "12/02/2026",
+            "ref": "<https://000040.awsfcaj.com/4-cleanup/>\nInternal Team"
+          },
+          {
+            "day": "Thu",
+            "desc": "- **Finalizing the Final Project:**\n- Integrate modules, fix bugs, and optimize the system.\n- Apply security and cost optimization best practices (learned in previous weeks) to the project's architecture.",
+            "start": "12/03/2026",
+            "end": "12/03/2026",
+            "ref": "Team Project Docs"
+          },
+          {
+            "day": "Fri",
+            "desc": "- **Reporting & Presentation:**\n- Finalize the technical documentation.\n- Write the Demo script and conduct a dry run of the project presentation for the mentors/judges.",
+            "start": "12/04/2026",
+            "end": "12/04/2026",
+            "ref": "Team Project Docs"
+          }
+        ],
+        "achievements": "- Successfully completed the Cost and Usage Analysis lab, gaining the ability to interpret complex billing reports and pinpoint wasted resources on AWS.\n- Completely and safely cleaned up all practice lab environments.\n- Collaborated with the team to successfully finalize and package the final project, ensuring the Cloud/AI architecture runs stably, securely, and meets the internship program's evaluation criteria.\n- Fully prepared a professional documentation set and a visual Demo script, building confidence for the final project defense."
+      },
+      "vi": {
+        "objectives": "- Thực hành rà soát, trích xuất và phân tích chuyên sâu dữ liệu chi phí và sử dụng tài nguyên (Cost and Usage Analysis) trên AWS.\n- Dọn dẹp toàn bộ tài nguyên lab không cần thiết để tối ưu chi phí dự án.\n- Phối hợp cùng các thành viên trong nhóm hoàn thiện đồ án/project cuối kỳ thực tập, chuẩn bị cho buổi nghiệm thu và thuyết trình.",
+        "tasks": [
+          {
+            "day": "2",
+            "desc": "- Đọc tổng quan bài thực hành Phân tích chi phí.\n- Chuẩn bị môi trường, tài nguyên và thiết lập các điều kiện tiên quyết (Prerequisites) cho bài lab.",
+            "start": "30/11/2026",
+            "end": "30/11/2026",
+            "ref": "<https://000040.awsfcaj.com/>\n<https://000040.awsfcaj.com/1-introduce/>\n<https://000040.awsfcaj.com/2-prerequiste/>"
+          },
+          {
+            "day": "3",
+            "desc": "- **Thực hành Phân tích Chi phí (Cost and Usage Analysis):**\n- Phân tích sâu dữ liệu billing, bóc tách chi phí của từng dịch vụ và đánh giá hiệu quả sử dụng tài nguyên.",
+            "start": "01/12/2026",
+            "end": "01/12/2026",
+            "ref": "<https://000040.awsfcaj.com/3-costandusageanalysis/>"
+          },
+          {
+            "day": "4",
+            "desc": "- Dọn dẹp tài nguyên (Clean up) của bài lab để tránh phát sinh chi phí.\n- Họp nhóm thống nhất các hạng mục cuối cùng của Project thực tập (FCAJ Buildrathon).",
+            "start": "02/12/2026",
+            "end": "02/12/2026",
+            "ref": "<https://000040.awsfcaj.com/4-cleanup/>\nNội bộ nhóm"
+          },
+          {
+            "day": "5",
+            "desc": "- **Hoàn thiện Project cuối kỳ:**\n- Ghép nối các module, fix lỗi (bug) và tối ưu hóa hệ thống.\n- Áp dụng các kiến thức bảo mật và tối ưu chi phí (đã học các tuần trước) vào kiến trúc dự án.",
+            "start": "03/12/2026",
+            "end": "03/12/2026",
+            "ref": "Tài liệu Project nhóm"
+          },
+          {
+            "day": "6",
+            "desc": "- **Báo cáo & Thuyết trình:**\n- Hoàn thiện tài liệu báo cáo kỹ thuật (Documentation).\n- Viết kịch bản Demo và tổng duyệt phần thuyết trình đồ án với mentor/ban giám khảo.",
+            "start": "04/12/2026",
+            "end": "04/12/2026",
+            "ref": "Tài liệu Project nhóm"
+          }
+        ],
+        "achievements": "- Hoàn thành thành công bài thực hành Cost and Usage Analysis, biết cách đọc hiểu các báo cáo chi phí phức tạp và định vị được những tài nguyên đang lãng phí trên AWS.\n- Hoàn tất việc dọn dẹp các môi trường lab thực hành một cách an toàn.\n- Cùng nhóm hoàn thiện và đóng gói thành công đồ án cuối kỳ, đảm bảo kiến trúc Cloud/AI hoạt động ổn định, bảo mật và đáp ứng tốt tiêu chí đánh giá của chương trình thực tập.\n- Chuẩn bị sẵn sàng bộ tài liệu báo cáo chuyên nghiệp cùng kịch bản Demo trực quan, tự tin cho buổi bảo vệ đồ án."
+      }
+    }
+  ],
+  "blogEntries": [
+    {
+      "num": 1,
+      "en": {
+        "title": "BUILDING AI APPLICATIONS ON AWS: COMBINING AMAZON BEDROCK, LAMBDA, AND API GATEWAY",
+        "summary": "In the current landscape of AI application development, integrating a Large Language Model (LLM) into a system is no longer a novel concept. However, the challenge lies in building an architecture that is scalable, easy to manage, and guarantees high operational performance."
+      },
+      "vi": {
+        "title": "XÂY DỰNG ỨNG DỤNG AI TRÊN AWS: KẾT HỢP AMAZON BEDROCK, LAMBDA VÀ API GATEWAY",
+        "summary": "Trong quá trình phát triển các ứng dụng AI hiện nay, việc tích hợp một mô hình ngôn ngữ lớn (LLM) vào hệ thống không còn là điều quá xa lạ. Tuy nhiên, làm thế nào để xây dựng một kiến trúc vừa có khả năng mở rộng, vừa dễ quản lý và đảm bảo hiệu suất hoạt động?"
+      }
+    },
+    {
+      "num": 2,
+      "en": {
+        "title": "DATA SECURITY CHALLENGE WITH S3, KMS, CLOUDTRAIL & ATHENA",
+        "summary": "Taking an app to Production means security is always one of the biggest headaches for developers. The ultimate question is: how do you store sensitive data in the cloud securely (encrypted) while pinpointing exactly who accessed your data?"
+      },
+      "vi": {
+        "title": "BÀI TOÁN BẢO MẬT DỮ LIỆU VỚI S3, KMS, CLOUDTRAIL & ATHENA",
+        "summary": "Đưa app lên Production thì bảo mật lúc nào cũng là bài toán làm anh em dev đau đầu nhất. Câu hỏi đặt ra là: làm sao để lưu trữ data nhạy cảm trên mây vừa an toàn (mã hóa), lại vừa nắm được chính xác ai vừa đụng vào data của mình?"
+      }
+    },
+    {
+      "num": 3,
+      "en": {
+        "title": "DECOUPLING FRONTEND & BACKEND CI/CD PIPELINES ON AWS",
+        "summary": "When building Serverless applications, establishing a flexible Continuous Integration and Continuous Deployment (CI/CD) workflow is absolutely crucial. Instead of relying on third-party tools, an approach utilizing a full suite of AWS native services (CodePipeline, CodeBuild, CloudFormation...) provides high synchronization. The highlight of this architecture is the complete decoupling between the static interface deployment pipeline and the infrastructure update pipeline."
+      },
+      "vi": {
+        "title": "TÁCH BẠCH LUỒNG CI/CD CHO FRONTEND & BACKEND TRÊN AWS",
+        "summary": "Khi xây dựng ứng dụng Serverless, việc thiết lập một quy trình Tích hợp và Triển khai liên tục (CI/CD) linh hoạt là cực kỳ quan trọng. Thay vì sử dụng các công cụ bên thứ ba, hướng tiếp cận sử dụng trọn bộ dịch vụ native của AWS (CodePipeline, CodeBuild, CloudFormation...) mang lại sự đồng bộ cao. Điểm nhấn của kiến trúc này là sự phân tách hoàn toàn giữa luồng deploy giao diện tĩnh và luồng cập nhật hạ tầng."
+      }
+    }
+  ],
+  "eventEntries": [
+    {
+      "num": 1,
+      "photos": [
+        {
+          "url": "static/images/4-EventParticipated/4.1-Event1/event1-1.png",
+          "caption": "Hình ảnh sự kiện 1 (#1)",
+          "captionEn": "Event 1 Photo #1"
+        },
+        {
+          "url": "static/images/4-EventParticipated/4.1-Event1/event1-1-vi.png",
+          "caption": "Hình ảnh sự kiện 1 (Bản tiếng Việt #1)",
+          "captionEn": "Event 1 Photo (Vietnamese edition #1)"
+        }
+      ],
+      "en": {
+        "name": "First Cloud AI Journey (FCAJ) Kickoff",
+        "date": "08:30, September 26, 2026",
+        "location": "26th Floor, Bitexco Tower, 02 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City",
+        "role": "Attendee",
+        "organizer": "- **AWS Study Group:** The host organization, promoting the \"Pay It Forward\" community spirit.\n- **AWS Vietnam:** Venue and tech-space sponsor at Bitexco Tower.\n- **CMC Global:** Co-organizing partner, sharing expertise on AI Agents and recruitment opportunities.",
+        "purpose": "- Kickstart the FCAJ Buildrathon 2026 Season 01 journey – a 6-month practical playground for the AI & Cloud community in Vietnam.\n- Connect a community of over 300 builders, interns, and industry experts from AWS and CMC Global.\n- Disseminate rules, orient the project roadmap, and share practical experiences through the Talkshow \"The Thinking Behind Building The Bot\".\n- Create career opportunities (Fast-track) and 1-1 networking sessions with the Human Resources (HR) team from enterprise partners.",
+        "highlights": "**Talkshow: \"The Thinking Behind Building The Bot\"**\n\nThis was the technical highlight of the event, focusing on how to design and develop AI Agents:\n- **Architecture Thinking:** Guidelines on laying a proper architectural foundation for a Bot right from the very first lines of code.\n- **Optimizing AI Agents:** Discussions on real-world challenges when deploying AI Agents in an enterprise environment – data handling, cost optimization, and performance tuning.\n- **Test Deconstruction:** Experts directly \"dissected\" tough assessment tests, helping participants learn from real-world troubleshooting scenarios.\n\n**The Buildrathon 2026 Journey**\n\n- Officially announced the 6-month roadmap for Season 01.\n- Inspired and motivated participating teams to create highly applicable and quality AI/Cloud products.\n\n**Career Fast-track**\n\n- Networking activities to expand job opportunities.\n- Direct 1-1 interactions with the HR team from CMC Global to understand market demands and career development paths in the AI/Cloud industry.",
+        "learnings": "**Product Thinking**\n\n- **Practical Mindset:** Understood that building a Bot is not just about making API calls, but designing a scalable architecture that solves actual business problems.\n- **Optimization:** Clearly recognized the difference between a personal project and a production-grade AI Agent (which requires strict attention to security, cost management, and latency).\n\n**Skills & Career Orientation**\n\n- **Problem-solving:** Learned approaches to solving complex technical issues through the experts' test deconstruction session.\n- **Career Path:** Gained a clearer understanding of the specific skills that top tech companies (like CMC Global) are currently looking for in Cloud & AI candidates.\n\n- **Apply System Thinking:** When starting the FCAJ final capstone project, I will heavily focus on mapping out the AWS infrastructure architecture before writing any code.\n- **AI Agent Deployment:** Apply tips from the talkshow to design the team's Bot, ensuring a flexible and cost-optimized architecture.\n- **Teamwork:** Promote the \"Pay It Forward\" spirit by sharing the knowledge gained from the event with team members who couldn't attend.",
+        "experience": "Attending the Kickoff event at the AWS Office (Bitexco) was a true technological \"cauldron\", bringing me immense excitement and motivation for the upcoming internship journey. Here are some standout experiences:\n\n**Dynamic and Enthusiastic Atmosphere**\n- The presence of over 300 fellow builders created an incredibly explosive networking space. Being inside the AWS Vietnam office was a truly inspiring experience for someone newly stepping into the Cloud industry like me.\n\n**Practical Learning via the Talkshow**\n- The discussion session \"The Thinking Behind Building The Bot\" with experts from CMC Global was extremely high-quality. Instead of purely theoretical concepts, I witnessed how they decoded difficult technical tests, which helped me understand the mindset of \"senior\" engineers when facing system issues.\n\n**Excellent Networking Opportunities**\n- The event wasn't just about technical skills; it also helped me expand my professional network. Chatting directly with Mentors and the CMC Global HR team helped me clearly outline my career path after graduation.\n\n**Key Takeaways**\n- The next 6 months of the Buildrathon will be highly challenging but also a \"golden\" opportunity for hands-on collision with real projects.\n- To build a robust AI/Cloud product, technology and tools are only half the battle; the other half lies in an Architecture Mindset and solid teamwork capabilities.\n\n\nOverall, the Kickoff event boosted my energy by 200%. The event went far beyond a standard rule-briefing session, delivering invaluable practical knowledge and a readiness to conquer all challenges in the upcoming FCAJ Buildrathon 2026 season."
+      },
+      "vi": {
+        "name": "Lễ khởi động First Cloud AI Journey (FCAJ) Kickoff",
+        "date": "08:30, 26/09/2026",
+        "location": "Tầng 26, Tháp Bitexco, 02 Hải Triều, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+        "role": "Người tham dự",
+        "organizer": "- **AWS Study Group:** Đơn vị chủ trì, mang tinh thần cộng đồng \"Pay It Forward\".\n- **AWS Việt Nam:** Hỗ trợ địa điểm và không gian công nghệ tại Bitexco Tower.\n- **CMC Global:** Đối tác đồng hành, chia sẻ chuyên môn về AI Agent và cơ hội tuyển dụng.",
+        "purpose": "- Khởi động hành trình FCAJ Buildrathon 2026 Season 01 – sân chơi thực chiến kéo dài 6 tháng dành cho cộng đồng AI & Cloud tại Việt Nam.\n- Kết nối cộng đồng hơn 300 builders, thực tập sinh và các chuyên gia từ AWS, CMC Global.\n- Phổ biến luật chơi, định hướng lộ trình dự án và chia sẻ kinh nghiệm thực tế qua Talkshow \"The Thinking Behind Building The Bot\".\n- Tạo cơ hội nghề nghiệp (Fast-track) và kết nối 1-1 với đội ngũ tuyển dụng (HR) của đối tác doanh nghiệp.",
+        "highlights": "**Talkshow: \"The Thinking Behind Building The Bot\"**\n\nĐây là điểm nhấn công nghệ của sự kiện, tập trung vào cách thiết kế và phát triển AI Agent:\n- **Tư duy kiến trúc (Architecture Thinking):** Hướng dẫn cách đặt nền móng kiến trúc chuẩn chỉnh cho một con Bot ngay từ những dòng code đầu tiên.\n- **Tối ưu AI Agent:** Bàn luận về bài toán thực tế khi đưa AI Agent vào hoạt động trong môi trường doanh nghiệp (Enterprise environment) – cách xử lý dữ liệu, tối ưu chi phí và hiệu suất.\n- **Giải mã thử thách (Test Deconstruction):** Các chuyên gia trực tiếp \"mổ xẻ\" các bài test hóc búa, giúp người tham gia học hỏi từ những ca va chạm thực tế.\n\n**Hành Trình Buildrathon 2026**\n\n- Chính thức công bố lộ trình 6 tháng của Season 01.\n- Truyền cảm hứng và khích lệ tinh thần các đội thi (teams) hướng tới việc tạo ra những sản phẩm AI/Cloud có tính ứng dụng cao và chất lượng.\n\n**Fast-track Sự Nghiệp**\n\n- Hoạt động networking mở rộng cơ hội việc làm.\n- Tiếp xúc trực tiếp (1-1) với dàn HR từ CMC Global để tìm hiểu về nhu cầu thị trường và định hướng phát triển trong ngành AI/Cloud.",
+        "learnings": "**Tư Duy Sản Phẩm (Product Thinking)**\n\n- **Tư duy thực chiến:** Hiểu được rằng việc xây dựng một con Bot không chỉ là gọi API, mà phải thiết kế kiến trúc sao cho có thể mở rộng (scalable) và đáp ứng bài toán của doanh nghiệp.\n- **Tối ưu hóa:** Nhận thức rõ sự khác biệt giữa một project cá nhân và một AI Agent vận hành thực tế (cần quan tâm đến bảo mật, quản trị chi phí, độ trễ).\n\n**Kỹ Năng & Định Hướng**\n\n- **Problem-solving:** Cách tiếp cận và giải quyết các bài toán khó thông qua phần \"mổ xẻ\" bài test từ các chuyên gia.\n- **Career path:** Hiểu rõ hơn những kỹ năng mà các công ty lớn (như CMC Global) đang tìm kiếm ở các ứng viên mảng Cloud & AI hiện nay.\n\n- **Áp dụng tư duy hệ thống:** Khi bắt tay vào làm đồ án/dự án cuối khóa của FCAJ, sẽ chú trọng hơn vào việc vẽ kiến trúc hạ tầng trên AWS trước khi code.\n- **Triển khai AI Agent:** Áp dụng những tips từ talkshow vào việc thiết kế Bot cho team, đảm bảo kiến trúc linh hoạt và tối ưu chi phí.\n- **Teamwork:** Phát huy tinh thần \"Pay It Forward\", chia sẻ kiến thức đã học được trong sự kiện cho các thành viên trong team chưa có cơ hội tham dự.",
+        "experience": "Sự kiện Kickoff tại văn phòng AWS (Bitexco) là một \"chảo lửa\" công nghệ đúng nghĩa, mang lại cho tôi sự hào hứng và động lực to lớn cho chặng đường thực tập phía trước. Dưới đây là những trải nghiệm nổi bật:\n\n**Không khí năng động và nhiệt huyết**\n- Sự góp mặt của hơn 300 \"anh em\" builder đã tạo ra một không gian kết nối cực kỳ bùng nổ. Được đứng trong văn phòng AWS Việt Nam thực sự là một trải nghiệm truyền cảm hứng cho một người mới bước chân vào ngành Cloud như tôi.\n\n**Học hỏi thực chiến qua Talkshow**\n- Phiên thảo luận \"The Thinking Behind Building The Bot\" cùng các chuyên gia từ CMC Global cực kỳ chất lượng. Thay vì lý thuyết suông, tôi được xem cách họ giải mã các bài test khó, từ đó hiểu rõ hơn về cách các kỹ sư \"senior\" tư duy khi gặp sự cố hệ thống.\n\n**Cơ hội networking tuyệt vời**\n- Sự kiện không chỉ có technical mà còn giúp tôi mở rộng mối quan hệ. Việc được trò chuyện trực tiếp với các Mentor và đội ngũ HR của CMC Global giúp tôi định hình rõ ràng hơn lộ trình phát triển sự nghiệp (career path) của bản thân sau khi ra trường.\n\n**Bài học rút ra**\n- Hành trình 6 tháng tới của Buildrathon sẽ rất thử thách nhưng cũng là cơ hội \"vàng\" để va chạm thực tế. \n- Để xây dựng một sản phẩm AI/Cloud tốt, công nghệ (Tools) chỉ là một nửa, nửa còn lại nằm ở tư duy kiến trúc (Architecture Mindset) và khả năng làm việc nhóm.\n\n\nTổng thể, buổi Kickoff đã tiếp thêm cho tôi 200% năng lượng. Sự kiện đã vượt ra khỏi khuôn khổ một buổi phổ biến luật chơi thông thường, mang đến những kiến thức thực chiến đắt giá và một tinh thần sẵn sàng chinh phục mọi thử thách trong mùa giải FCAJ Buildrathon 2026.v"
+      }
+    },
+    {
+      "num": 2,
+      "photos": [
+        {
+          "url": "static/images/4-EventParticipated/4.2-Event2/event2-1.png",
+          "caption": "Hình ảnh sự kiện 2 (#1)",
+          "captionEn": "Event 2 Photo #1"
+        },
+        {
+          "url": "static/images/4-EventParticipated/4.2-Event2/event2-2.png",
+          "caption": "Hình ảnh sự kiện 2 (#2)",
+          "captionEn": "Event 2 Photo #2"
+        }
+      ],
+      "en": {
+        "name": "AWS Cloud Day and AI Day Hanoi - Watch Party",
+        "date": "08:30, September 29, 2026",
+        "location": "26th Floor, Bitexco Tower, 02 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City",
+        "role": "Attendee",
+        "organizer": "- **Organized by:** AWS Study Group.\n- **Venue:** AWS Vietnam Office, 26th & 36th Floors, Bitexco Financial Tower, HCMC.\n- **Scale:** Over 300 builders, developers, and tech experts.",
+        "purpose": "- Catch up with the latest Cloud Computing and Artificial Intelligence trends directly broadcasted from the main AWS Cloud & AI Day 2026 event in Hanoi.\n- Create a comprehensive technological experience and networking space for the Cloud & AI Builders community in the Southern region.\n- Facilitate live discussion forums and practical problem-solving sessions regarding AI and Cloud computing among interns, developers, and Solution Architects.",
+        "highlights": "**Seamless Knowledge Connection via Hanoi Keynote**\n- Live-streamed valuable insights and keynote sessions from top AWS leaders and industry experts.\n- Gained deep insights into three technological focal points:\n  + The emerging wave of **Agentic AI** (Autonomous AI).\n  + Infrastructure optimization strategies for **Data Foundations**.\n  + Enterprise-scale Cloud Modernization strategies.\n\n**Live \"In-the-Trenches\" Discussions**\n- Instead of just passively watching a livestream, builders and Solution Architects (SA) in HCMC created highly interactive \"roundtable\" discussions during breaks.\n- Deep-dived into the challenges of moving **AI Agents** from experimental (sandbox/lab) environments to real-world production.\n- Actively debated and shared practical experiences regarding the evergreen topic: **Cloud Cost Optimization**.\n\n**Networking & Spreading Community Spirit**\n- Built a strong professional network through constant handshakes and greetings within the cozy yet professional AWS Office space.\n- Reaffirmed the core value of the AWS Study Group: Building a community where knowledge is freely shared, serving as a launchpad for every builder's career.",
+        "learnings": "**Technological Mindset & Solutions**\n- **Agentic AI:** Understood the paradigm shift from standard Generative AI (content generation) to Agentic AI (AI capable of reasoning and autonomously executing task chains).\n- **Data Foundation:** Recognized that for AI to operate accurately and effectively, enterprises must possess a clean, well-organized, and highly secure Data Foundation on the Cloud.\n\n**Practical Skills**\n- Absorbed valuable tips and best practices for Cost Optimization from real-world case studies shared by senior Devs and SAs during the roundtable discussions.\n\n- **Data Pipeline Design:** Will prioritize designing a proper and scalable Data Foundation right from the beginning of the final capstone project.\n- **AI Agent Deployment:** Apply practical perspectives gained from the discussions to develop the team's AI Bot during the Buildrathon, ensuring it is not just functional but highly applicable.\n- **Cost Management (FinOps):** Strictly apply the shared AWS cost optimization experiences to effectively manage the $100 AWS Credit budget.",
+        "experience": "The Watch Party on September 29th brought a completely unique vibe. Even though the main event was taking place in Hanoi, the heat on the 26th and 36th floors of the Bitexco tower was equally intense.\n\n**Multi-dimensional Discussion Experience**\nWhat impressed me the most was not the large livestream screen, but the interactive spirit of the AWS Study Group community. The impromptu \"roundtable\" discussions between interns, Developers, and Solution Architects helped answer many of my questions about running AI Agents in production—things rarely covered in textbooks.\n\n**Community Bonding Atmosphere**\nThe AWS office space provided a professional yet warm environment. Seeing over 300 fellow builders put aside their busy weekends to gather and absorb new knowledge together infused me with incredibly positive energy.\n\n**Key Takeaways**\nI realized that while self-study is crucial in the tech industry, participating in communities and listening to the \"hard-earned\" experiences of seniors significantly reduces the time spent on trial and error.\n\n\nIn conclusion, the AWS Cloud & AI Day 2026 - Watch Party was a fulfilling day of knowledge and connection, expanding my vision on Agentic AI and thoroughly preparing me for the upcoming challenges in the Buildrathon."
+      },
+      "vi": {
+        "name": "AWS Cloud Day and AI Day Hanoi - Watch Party",
+        "date": "08:30, 29/09/2026",
+        "location": "Tầng 26, Tháp Bitexco, 02 Hải Triều, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+        "role": "Người tham dự",
+        "organizer": "- **Đơn vị tổ chức:** AWS Study Group.\n- **Địa điểm:** Văn phòng AWS Việt Nam, Tầng 26 & 36, Tòa nhà Bitexco Financial Tower, TP.HCM.\n- **Quy mô:** Hơn 300 builders, lập trình viên và chuyên gia tham dự.",
+        "purpose": "- Cập nhật những xu hướng công nghệ đám mây và trí tuệ nhân tạo mới nhất trực tiếp từ sự kiện AWS Cloud & AI Day 2026 (đầu cầu Hà Nội).\n- Tạo không gian kết nối (networking) và trải nghiệm công nghệ trọn vẹn cho cộng đồng Cloud & AI Builders tại khu vực phía Nam.\n- Tạo diễn đàn thảo luận trực tiếp, \"mổ xẻ\" các bài toán thực chiến về AI và Cloud giữa các thực tập sinh, lập trình viên và các chuyên gia Solution Architect.",
+        "highlights": "**Kết Nối Tri Thức Từ Keynote Hà Nội**\n- Theo dõi trực tiếp (Livestream) các phần chia sẻ đắt giá từ các lãnh đạo cấp cao và chuyên gia hàng đầu của AWS.\n- Cập nhật sâu sâu sắc về 3 trọng tâm công nghệ: \n  + Làn sóng **Agentic AI** (AI tự chủ hành động).\n  + Bài toán tối ưu hạ tầng dữ liệu (**Data Foundation**).\n  + Chiến lược hiện đại hóa hệ thống Cloud cho các doanh nghiệp lớn.\n\n**Thảo Luận & \"Mổ Xẻ\" Thực Chiến Tại Chỗ**\n- Không chỉ dừng lại ở việc xem livestream, các builders và Solution Architect (SA) tại TP.HCM đã tổ chức các \"bàn tròn\" thảo luận rôm rả ngay trong giờ nghỉ.\n- Đi sâu phân tích cách đưa **AI Agent** từ môi trường thử nghiệm (sandbox/lab) vào thực tế vận hành (production).\n- Tranh luận và chia sẻ kinh nghiệm thực tế về bài toán muôn thuở: **Tối ưu hóa chi phí trên Cloud**.\n\n**Giao Lưu & Lan Tỏa Tinh Thần Cộng Đồng**\n- Xây dựng mạng lưới kết nối nghề nghiệp mạnh mẽ qua những cái bắt tay, lời chào hỏi giữa không gian ấm cúng của AWS Office.\n- Khẳng định giá trị cốt lõi của cộng đồng: Nơi tri thức được sẻ chia tự do và là bệ phóng phát triển sự nghiệp cho mọi builder.",
+        "learnings": "**Tư Duy Công Nghệ & Giải Pháp**\n- **Agentic AI:** Hiểu được sự dịch chuyển từ Generative AI thông thường (chỉ tạo nội dung) sang Agentic AI (AI có khả năng suy luận và tự thực thi chuỗi tác vụ).\n- **Data Foundation:** Nhận thức được rằng để AI hoạt động chính xác và hiệu quả, doanh nghiệp phải có một nền tảng dữ liệu (Data Foundation) sạch, được tổ chức tốt và bảo mật trên Cloud.\n\n**Kỹ Năng Thực Chiến**\n- Học hỏi được các mẹo và best practices về tối ưu chi phí hạ tầng (Cost Optimization) từ những ca \"thực chiến\" do các anh chị Dev và SA đi trước chia sẻ lại trong lúc thảo luận.\n\n- **Thiết kế Data Pipeline:** Sẽ chú trọng hơn vào việc thiết kế cấu trúc dữ liệu (Data Foundation) chuẩn chỉnh ngay từ đầu khi làm dự án cuối khóa.\n- **Triển khai AI Agent:** Áp dụng các góc nhìn thực tế từ buổi thảo luận để phát triển Bot AI trong chương trình Buildrathon, đảm bảo Bot không chỉ chạy được mà còn phải mang tính ứng dụng cao.\n- **Quản trị chi phí (FinOps):** Áp dụng triệt để các kinh nghiệm tối ưu chi phí AWS được chia sẻ để quản lý tốt số tiền 100$ Credit đang có.",
+        "experience": "Sự kiện Watch Party ngày 29/09 mang lại một cảm giác hoàn toàn khác biệt. Mặc dù sự kiện chính diễn ra ở Hà Nội, nhưng sức nóng tại Tầng 26 và 36 tòa nhà Bitexco lại không hề kém cạnh.\n\n**Trải nghiệm thảo luận đa chiều**\nĐiều làm tôi ấn tượng nhất không phải là xem màn hình lớn, mà là tinh thần tương tác của cộng đồng AWS Study Group. Những cuộc thảo luận \"bàn tròn\" ngẫu hứng giữa các thực tập sinh, Dev và Solution Architect đã giúp tôi giải đáp được rất nhiều thắc mắc về cách vận hành AI Agent trong thực tế mà sách vở ít đề cập.\n\n**Không khí gắn kết cộng đồng**\nKhông gian văn phòng AWS mang lại sự chuyên nghiệp nhưng rất ấm cúng. Việc hơn 300 anh em builder ngồi lại với nhau, gác lại công việc cuối tuần để cùng nhau tập trung cập nhật kiến thức mới đã truyền cho tôi một nguồn năng lượng cực kỳ tích cực.\n\n**Bài học rút ra**\nTôi nhận ra rằng trong ngành công nghệ, việc tự học là quan trọng, nhưng việc tham gia vào các cộng đồng để được lắng nghe kinh nghiệm \"xương máu\" từ những người đi trước sẽ giúp mình rút ngắn thời gian sai sót rất nhiều. \n\n\nTổng kết lại, AWS Cloud & AI Day 2026 - Watch Party là một ngày trọn vẹn của tri thức và sự kết nối, giúp tôi mở rộng tầm nhìn về Agentic AI và chuẩn bị sẵn sàng cho những thử thách tại Buildrathon."
+      }
+    },
+    {
+      "num": 3,
+      "photos": [
+        {
+          "url": "static/images/4-EventParticipated/4.3-Event3/event3-1.png",
+          "caption": "Hình ảnh sự kiện 3 (#1)",
+          "captionEn": "Event 3 Photo #1"
+        },
+        {
+          "url": "static/images/4-EventParticipated/4.3-Event3/event3-2.png",
+          "caption": "Hình ảnh sự kiện 3 (#2)",
+          "captionEn": "Event 3 Photo #2"
+        }
+      ],
+      "en": {
+        "name": "Fireside Chat with Dr. Werner Vogels (CTO of Amazon)",
+        "date": "08:30, October 02, 2026",
+        "location": "26th Floor, Bitexco Tower, 02 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City",
+        "role": "Attendee",
+        "organizer": "- **Keynote Speaker:** Dr. **Werner Vogels** – Vice President (VP) and Chief Technology Officer (CTO) at Amazon.\n- **Venue:** AWS Vietnam Office, 26th Floor, Bitexco Financial Tower, HCMC.",
+        "purpose": "- To meet and listen to direct insights from one of the foundational visionaries behind the modern cloud computing era.\n- To catch up on the pioneering vision regarding the future of technology, cloud computing, and large-scale distributed systems.\n- To deeply inspire the Vietnamese builder community through his famous mantra: **\"Now Go Build\"**.",
+        "highlights": "**Vision on Distributed Systems**\nDr. Werner Vogels shared profound perspectives on designing and operating large-scale distributed systems. He emphasized the core elements that help Amazon's systems maintain high availability, limitless scalability, and ultimate flexibility.\n\n**Customer-Centric Innovation**\nInnovation does not stem from pursuing technology for technology's sake, but must originate from solving actual customer problems. Every architecture and service created by AWS revolves around this \"Customer Obsession\" philosophy.\n\n**The \"Now Go Build\" Spirit**\nThis is Dr. Werner Vogels' iconic message. He encourages engineers and developers to stop hesitating, reduce pure theorizing, and immediately get hands-on in building solutions that shape the future.",
+        "learnings": "- **Design Thinking:** System building must always anticipate failure (\"Everything fails, all the time\"). Therefore, architectures must be designed to be self-healing and resilient.\n- **Dedication & Drive:** Gained a clearer understanding of the role developers/builders play in using technology to solve major societal and business challenges.\n\n- **Applying System Design Thinking:** Incorporating the \"design for failure\" philosophy into the FCAJ final project. Focusing more on establishing automated recovery and error-handling mechanisms rather than just writing code for the happy path.\n- **Customer-Centric Approach:** When designing features for our AI Agent, the team will prioritize user experience over cramming in unnecessarily complex technologies.",
+        "experience": "Attending the fireside chat with Dr. Werner Vogels was an unbelievable honor for a young professional just starting their Cloud & AI journey like me.\n\n**The Approachability of a Tech Legend**\nDespite being the CTO of one of the world's largest tech corporations, Dr. Werner presented a remarkably approachable and open demeanor. The stories he shared were not dry or purely academic, but highly practical and deeply inspiring.\n\n**Igniting the \"Now Go Build\" Motivation**\nHearing the \"Now Go Build\" philosophy directly from its creator infused me with immense motivation. His passion for building and empowering technologists truly touched the hearts of young builders.\n\n**Key Takeaways**\nA heartfelt thank you to Dr. Werner Vogels for taking the precious time to visit the AWS HCMC office. His wisdom and pioneering vision proved that the ultimate technology is the one that solves customer pain points in the most simple and resilient way.\n\n\nThis chat was more than just a tech event; it was an unforgettable milestone that reshaped my professional mindset: Less theory, obsess over the customer, and \"Now Go Build\"!"
+      },
+      "vi": {
+        "name": "Trò chuyện cùng Tiến sĩ Werner Vogels (CTO của Amazon)",
+        "date": "08:30, 02/10/2026",
+        "location": "Tầng 26, Tháp Bitexco, 02 Hải Triều, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+        "role": "Người tham dự",
+        "organizer": "- **Diễn giả chính:** Tiến sĩ **Werner Vogels** – Phó Chủ tịch (VP) kiêm Giám đốc Công nghệ (CTO) toàn cầu tại Amazon.\n- **Địa điểm:** Văn phòng AWS Việt Nam, Tầng 26, Tòa nhà Bitexco Financial Tower, TP.HCM.",
+        "purpose": "- Gặp gỡ và lắng nghe những chia sẻ trực tiếp từ một trong những \"khai quốc công thần\" đặt nền móng cho kỷ nguyên công nghệ đám mây hiện đại.\n- Cập nhật tầm nhìn tiên phong về tương lai của công nghệ, điện toán đám mây và hệ thống phân tán quy mô lớn.\n- Truyền cảm hứng sâu sắc cho cộng đồng builder Việt Nam thông qua triết lý nổi tiếng: **\"Now Go Build\"** (Bây giờ hãy xây dựng).",
+        "highlights": "**Tầm nhìn về Hệ Thống Phân Tán (Distributed Systems)**\nTiến sĩ Werner Vogels đã chia sẻ những góc nhìn chuyên sâu về cách thiết kế và vận hành các hệ thống phân tán quy mô lớn. Ông nhấn mạnh vào các yếu tố cốt lõi giúp hệ thống của Amazon luôn đảm bảo được tính sẵn sàng cao, khả năng mở rộng không giới hạn và tính linh hoạt.\n\n**Triết lý Đổi Mới Tập Trung Vào Khách Hàng (Customer-Centric Innovation)**\nSự đổi mới không xuất phát từ việc theo đuổi công nghệ đơn thuần, mà phải bắt nguồn từ việc giải quyết các bài toán thực tế của khách hàng. Mọi kiến trúc và dịch vụ được AWS tạo ra đều xoay quanh triết lý \"Customer Obsession\" này.\n\n**Tinh thần \"Now Go Build\"**\nĐây là thông điệp mang tính biểu tượng của TS. Werner Vogels. Ông khuyến khích các kỹ sư, lập trình viên hãy thôi chần chừ, bớt lý thuyết và bắt tay ngay vào việc xây dựng các giải pháp kiến tạo tương lai.",
+        "learnings": "- **Tư duy thiết kế (Design Thinking):** Xây dựng hệ thống luôn phải dự phòng cho sự thất bại (\"Everything fails, all the time\"). Từ đó, thiết kế kiến trúc sao cho hệ thống có thể tự phục hồi (resilient).\n- **Động lực cống hiến:** Nhận thức rõ hơn vai trò của các nhà phát triển (developers/builders) trong việc sử dụng công nghệ để giải quyết các vấn đề lớn của xã hội và doanh nghiệp.\n\n- **Áp dụng tư duy thiết kế hệ thống:** Đưa triết lý \"thiết kế cho sự thất bại\" vào việc xây dựng đồ án/dự án FCAJ. Chú trọng hơn vào việc thiết lập cơ chế tự động phục hồi và xử lý lỗi cho ứng dụng thay vì chỉ viết code cho trường hợp lý tưởng (happy path).\n- **Lấy người dùng làm trung tâm:** Khi thiết kế các tính năng cho AI Agent, team sẽ đặt trải nghiệm người dùng lên hàng đầu thay vì cố gắng nhồi nhét những công nghệ phức tạp không cần thiết.",
+        "experience": "Được tham dự buổi trò chuyện cùng Tiến sĩ Werner Vogels là một vinh dự không thể tin được đối với một người trẻ đang bắt đầu hành trình Cloud & AI như tôi. \n\n**Sự gần gũi của một huyền thoại công nghệ**\nMặc dù là CTO của một trong những tập đoàn công nghệ lớn nhất thế giới, Tiến sĩ Werner lại mang đến một phong thái vô cùng gần gũi, cởi mở. Những câu chuyện ông chia sẻ không khô khan mang tính học thuật mà đầy tính thực tiễn và truyền cảm hứng.\n\n**Động lực \"Now Go Build\" bùng cháy**\nKhoảnh khắc được nghe trực tiếp triết lý \"Now Go Build\" từ chính người sáng tạo ra nó đã tiếp thêm cho tôi một nguồn động lực to lớn. Niềm đam mê của ông dành cho việc trao quyền cho các nhà công nghệ thực sự chạm đến trái tim của những builder trẻ.\n\n**Bài học rút ra**\nMột lời cảm ơn chân thành đến Tiến sĩ Werner Vogels vì đã dành thời gian quý giá đến thăm văn phòng AWS TP.HCM. Trí tuệ và tầm nhìn tiên phong của ông đã chứng minh rằng: Công nghệ đỉnh cao nhất chính là công nghệ giải quyết được nỗi đau của khách hàng một cách đơn giản và bền bỉ nhất.\n\n\nBuổi trò chuyện này không chỉ là một sự kiện công nghệ, mà còn là một dấu ấn khó quên định hình lại tư duy làm nghề của tôi: Bớt lý thuyết, tập trung vào khách hàng và \"Now Go Build\"!"
+      }
+    },
+    {
+      "num": 4,
+      "photos": [
+        {
+          "url": "static/images/4-EventParticipated/4.4-Event4/event4-1.png",
+          "caption": "Hình ảnh sự kiện 4 (#1)",
+          "captionEn": "Event 4 Photo #1"
+        },
+        {
+          "url": "static/images/4-EventParticipated/4.4-Event4/event4-2.png",
+          "caption": "Hình ảnh sự kiện 4 (#2)",
+          "captionEn": "Event 4 Photo #2"
+        }
+      ],
+      "en": {
+        "name": "FCAJ October Meetup & Networking",
+        "date": "08:30, October 24, 2026",
+        "location": "26th Floor, Bitexco Tower, 02 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City",
+        "role": "Attendee",
+        "organizer": "- **Speakers:** Mr. Kiet Tran (Revve AI), Mr. Long Huynh & Mr. Thinh Nguyen (Styl Solution), Mr. Xuan An (Leader AWS Student Builder Group HCMUTE), Mr. Khoa Kieu (Tech Lead ACB) & Mr. Nghi Danh (AWS Community Builder).\n- **Time & Venue:** 9:00 - 12:00 AM, Saturday, October 24, 2026, at the AWS Office, 26th Floor, Bitexco Financial Tower, HCMC.",
+        "purpose": "- Gain practical insights into Cloud and AI Agents directly from Tech Leads and engineers working in the industry.\n- Explore advanced architectural solutions on AWS (Voice AI, Resource Access Manager, Automated Pentesting, Bedrock AgentCore).\n- Network, connect, and learn from real-world experiences in developing AI Agents for enterprise environments.",
+        "highlights": "The Meetup was a highly condensed session packed with top-tier technical \"brainpower\" across 5 distinct topics:\n\n**Session 1: Building a Vietnamese Voice-AI Contact Center**\n- Explored Voice AI architecture on AWS optimized for low latency (~1.8s) to deliver smooth conversational experiences.\n- Highlight: A highly impressive and natural live demo where the AI directly conducted a preliminary job interview for a Cloud Engineer position in Vietnamese.\n\n**Session 2: AWS Resource Access Manager (RAM)**\n- Solutions for securely sharing resources across accounts within an AWS Organization.\n- Strategies for centralized network management and tightly integrating IAM policies with Service Control Policies (SCP) to enforce permission ceilings and save costs.\n\n**Session 3: AWS Pentest with Security Agent**\n- Early infrastructure security assessment (Shift-left security): Reviewing Terraform code directly on GitLab/GitHub PRs to catch vulnerabilities.\n- Utilizing a Security Agent acting as a real user to conduct automated pentesting in SIT/UAT environments before production deployment.\n\n**Session 4: Amazon Bedrock AgentCore**\n- A comprehensive look at bringing Agents to production:\n  + **Agent Runtime:** Running MicroVMs on EC2 Spot instances for maximum cost efficiency.\n  + **Memory System:** Stratified into Short-term (synchronous) and Long-term (asynchronous) layers, enabling the AI to deeply understand user context.\n\n**Session 5: Kiro Crew (24/7 AI Agent)**\n- Designing an AI Agent to assist with code reviews and system checks running 24/7.\n- **Creating Artifacts:** Automatically scraping real-world job data and generating visual statistical charts directly in the chat interface.\n- **Context Window Management:** Implementing an Auto Compact mechanism when context reaches 70-90% thresholds, and a \"Break down context\" feature to strictly monitor token consumption.\n- **Memory & Guardrails:** Strategies for cleaning up obsolete memory to prevent cost bloat, and setting up strict security Guardrails to prevent the AI from arbitrarily deleting infrastructure or exposing server secrets/credentials.",
+        "learnings": "- **AI Agent Architectural Mindset:** Realized that deploying AI in reality requires more than just a smart model; it demands solving issues related to latency, token management (Context Window), and memory storage costs.\n- **Automated Security:** Understood the critical importance of AI Guardrails and integrating security testing (Pentest) right from the Terraform coding phase.\n\n- **Token & Context Management:** Will immediately apply the Auto Compact mechanism and conversation flow management to our team's Bot to avoid exceeding LLM token limits, thereby saving AWS Credits.\n- **Establishing Guardrails:** Will design a robust safety control layer to ensure our team's AI Agent cannot execute dangerous commands or leak sensitive information.",
+        "experience": "Saturday morning at Bitexco was truly a memorable and energetic experience.\n\n**Expanded Perspectives from the Industry**\nListening directly to Tech Leads made me realize that practical, real-world knowledge is vastly broader and more fascinating than standard lab exercises. Revve AI's live Vietnamese interview demo completely blew me away with the current maturity level of Voice AI technology.\n\n**The Captivating Kiro Crew Session**\nThe technical Q&A at the end of the session with Mr. Khoa Kieu and Mr. Nghi Danh was my absolute favorite part. The way they solved \"painful\" problems like cleaning up old memory or setting up AI Guardrails exactly answered the bottlenecks my team is currently facing in our capstone project.\n\n**Key Takeaways**\nEvery event I attend reinforces the need to proactively connect, confidently network, and continually push myself to learn more. A sincere thank you to the speakers and organizers for creating such a fantastic knowledge-sharing playground, making the \"journey to the cloud\" for students and young builders incredibly engaging and motivating."
+      },
+      "vi": {
+        "name": "FCAJ October Meetup & Networking",
+        "date": "08:30, 24/10/2026",
+        "location": "Tầng 26, Tháp Bitexco, 02 Hải Triều, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+        "role": "Người tham dự",
+        "organizer": "- **Diễn giả:** Anh Kiệt Trần (Revve AI), Anh Long Huỳnh & Anh Thịnh Nguyễn (Styl Solution), Anh Xuân An (Leader AWS Student Builder Group HCMUTE), Anh Khoa Kiều (Tech Lead ACB) & Anh Nghi Danh (AWS Community Builder).\n- **Thời gian & Địa điểm:** 9:00 - 12:00 AM, Thứ Bảy ngày 24/10/2026 tại Văn phòng AWS, Tầng 26, Tòa nhà Bitexco Financial Tower, TP.HCM.",
+        "purpose": "- Tiếp cận kiến thức thực chiến về Cloud và AI Agent trực tiếp từ các Tech Lead và kỹ sư đang làm việc tại các doanh nghiệp.\n- Tìm hiểu các giải pháp kiến trúc nâng cao trên AWS (Voice AI, Resource Access Manager, Pentest tự động, Bedrock AgentCore).\n- Giao lưu, kết nối và học hỏi kinh nghiệm phát triển AI Agent trong môi trường doanh nghiệp thực tế.",
+        "highlights": "Buổi Meetup diễn ra cô đọng với 5 phiên (sessions) chứa đựng hàm lượng \"chất xám\" chuyên môn cực kỳ cao:\n\n**Session 1: Building a Vietnamese Voice-AI Contact Center**\n- Khám phá kiến trúc Voice AI trên AWS tối ưu hóa độ trễ xuống mức ~1.8s, mang lại trải nghiệm giao tiếp mượt mà.\n- Điểm nhấn: Live demo AI gọi điện trực tiếp phỏng vấn sơ tuyển vị trí Cloud Engineer bằng tiếng Việt cực kỳ tự nhiên.\n\n**Session 2: AWS Resource Access Manager (RAM)**\n- Giải pháp chia sẻ tài nguyên an toàn giữa các tài khoản trong AWS Organization.\n- Cách gom cụm quản trị mạng và kết hợp chặt chẽ giữa IAM policy với Service Control Policies (SCP) để kiểm soát trần quyền hạn, giúp doanh nghiệp tiết kiệm chi phí.\n\n**Session 3: AWS Pentest với Security Agent**\n- Đánh giá an toàn hạ tầng từ sớm (Shift-left security): Review code Terraform trực tiếp trên GitLab/GitHub PR để bắt lỗi.\n- Ứng dụng Security Agent đóng vai người dùng thực để tự động pentest trên môi trường SIT/UAT trước khi deploy lên Production.\n\n**Session 4: Amazon Bedrock AgentCore**\n- Trình bày toàn diện về việc đưa Agent lên môi trường production:\n  + **Agent Runtime:** Chạy MicroVM trên hạ tầng EC2 Spot để tối ưu chi phí.\n  + **Hệ thống Memory:** Phân tầng thành Short-term (đồng bộ) và Long-term (bất đồng bộ) giúp AI hiểu sâu ngữ cảnh người dùng.\n\n**Session 5: Kiro Crew (AI Agent 24/7)**\n- Bài toán thiết kế AI Agent hỗ trợ review code và kiểm tra hệ thống hoạt động 24/7.\n- **Tạo Artifacts:** Tự động cào dữ liệu việc làm thực tế và xuất biểu đồ thống kê ngay trong khung chat.\n- **Quản trị Context Window:** Cơ chế Auto Compact khi ngữ cảnh chạm ngưỡng 70-90% và tính năng \"Break down context\" để kiểm soát lượng token tiêu thụ.\n- **Memory & Guardrails:** Chiến lược dọn dẹp memory cũ tránh phình chi phí và thiết lập lớp rào chắn (Guardrails) bảo mật, ngăn AI tự ý xóa hạ tầng hoặc làm lộ secret/credential của máy chủ.",
+        "learnings": "- **Tư duy kiến trúc AI Agent:** Nhận ra rằng để đưa AI vào thực tế, không chỉ cần mô hình thông minh mà còn phải giải quyết bài toán độ trễ (latency), quản lý token (Context Window) và chi phí lưu trữ trí nhớ (Memory).\n- **Bảo mật tự động hóa:** Hiểu được tầm quan trọng của Guardrails cho AI và cách tích hợp kiểm thử bảo mật (Pentest) ngay từ khâu viết code Terraform.\n\n- **Quản lý Token & Context:** Áp dụng ngay cơ chế Auto Compact và quản lý luồng hội thoại cho con Bot của team dự án để tránh vượt quá giới hạn token của LLM, giúp tiết kiệm AWS Credit.\n- **Thiết lập Guardrails:** Sẽ thiết kế một lớp kiểm soát an toàn để đảm bảo AI Agent của team không thực thi các lệnh nguy hiểm hoặc rò rỉ thông tin nhạy cảm.",
+        "experience": "Sáng thứ Bảy tại Bitexco thực sự là một trải nghiệm đáng nhớ và bùng nổ năng lượng đối với tôi.\n\n**Góc nhìn mở rộng từ thực tế doanh nghiệp**\nĐược ngồi nghe trực tiếp các anh Tech Lead chia sẻ, tôi mới thấy kiến thức ngoài thực tế rộng lớn và thú vị hơn rất nhiều so với những bài lab tiêu chuẩn. Phần live demo AI phỏng vấn tiếng Việt của Revve AI đã thực sự làm tôi choáng ngợp về mức độ hoàn thiện của công nghệ Voice AI hiện tại.\n\n**Session Kiro Crew đầy sức hút**\nPhần hỏi đáp kỹ thuật cuối giờ với anh Khoa Kiều và anh Nghi Danh là phần tôi tâm đắc nhất. Cách các anh giải quyết bài toán \"nhức nhối\" như dọn dẹp memory cũ hay thiết lập Guardrails cho AI đã giải đáp chính xác những vướng mắc mà team tôi đang gặp phải khi làm đồ án.\n\n**Bài học rút ra**\nMỗi lần tham gia sự kiện là một lần tôi nhận ra mình cần phải chủ động kết nối, tự tin giao lưu và nỗ lực học hỏi nhiều hơn nữa. Xin chân thành cảm ơn các speaker và BTC đã tạo ra một sân chơi chia sẻ tri thức tuyệt vời, giúp \"hành trình lên mây\" của các sinh viên và builder trẻ trở nên hấp dẫn và tràn đầy động lực."
+      }
+    },
+    {
+      "num": 5,
+      "photos": [
+        {
+          "url": "static/images/4-EventParticipated/4.5-Event5/event5-1.png",
+          "caption": "Hình ảnh sự kiện 5 (#1)",
+          "captionEn": "Event 5 Photo #1"
+        },
+        {
+          "url": "static/images/4-EventParticipated/4.5-Event5/event5-2.png",
+          "caption": "Hình ảnh sự kiện 5 (#2)",
+          "captionEn": "Event 5 Photo #2"
+        }
+      ],
+      "en": {
+        "name": "Cloud Mastery",
+        "date": "08:30, November 14, 2026",
+        "location": "AWS Office, Ho Chi Minh City",
+        "role": "Attendee",
+        "organizer": "- **Speakers:** Experts and Mentors from the AWS community.\n- **Location:** AWS Office, 26th Floor, Bitexco Financial Tower, HCMC.",
+        "purpose": "- To create a networking and practical learning space focused on Cloud Computing for the young tech student community in Saigon.\n- To facilitate direct interaction with experts through an open Q&A format, helping students orient their career paths in the Cloud industry.\n- To build momentum and spread enthusiasm for the upcoming major event series dedicated to AWS-passionate students.",
+        "highlights": "**The Heat from the Young Student Community**\nThe event attracted a large number of tech-enthusiastic students from all over Ho Chi Minh City. The dynamic and passionate atmosphere of the youth filled the entire AWS office right from the very first minutes.\n\n**The \"Endless\" Discussion Session**\nThe brightest and most memorable highlight of the sharing session was the Q&A segment. Students continuously raised highly practical and sharp questions. The topics ranged from basic orientations for beginners (freshers) to in-depth technical inquiries about Cloud architecture. This enthusiasm made the Q&A session feel vibrant and \"endless\".\n\n**An Exciting Knowledge Playground**\nThe event concluded with a mini-game Quiz. Not only did it help everyone review the knowledge they had just acquired, but this game also received an incredibly enthusiastic response, bringing laughter and great bonding to the whole room.",
+        "learnings": "- **Multi-dimensional Perspectives:** Listening to the questions posed by other students helped me realize many practical aspects that I had never considered during my self-study.\n- **Clearer Orientation:** The answers provided by the experts helped me solidify my learning roadmap and specialize my Cloud skills for the future.\n\n- **Proactive Questioning Spirit:** From this event, I realized the importance of proactively diving deep into problems. I will actively discuss and ask \"tougher\" questions to my mentors during the execution of our team's FCAJ Buildrathon project.\n- **Broadening Problem-Solving Mindset:** Applying the specialized technical insights gathered from the Q&A session to optimize the current AWS architecture of our project.",
+        "experience": "Immersing myself in the Cloud Mastery event was truly an experience that left me feeling **incredibly excited**.\n\n**A Source of Positive Energy**\nMeeting peers who share the same burning passion for technology provided me with a massive boost of motivation. The hunger for learning from everyone around me made me realize that I need to push myself even harder.\n\n**Anticipating New Journeys**\nThe event concluded, yet it sparked a new excitement as I received \"leaked information\" about the AWS Student Community Day Vietnam 2026 Workshop happening this coming weekend. This is definitely an appointment I cannot miss!\n\n\nThe Cloud Mastery event was not just a place to absorb knowledge, but a fire that fueled my passion, reminding me that on this journey to conquer the Cloud, I am never alone!"
+      },
+      "vi": {
+        "name": "Cloud Mastery",
+        "date": "08:30, 14/11/2026",
+        "location": "Văn phòng AWS, TP. Hồ Chí Minh",
+        "role": "Người tham dự",
+        "organizer": "- **Khách mời/Diễn giả:** Các chuyên gia và Mentor từ cộng đồng AWS.\n- **Địa điểm:** Văn phòng AWS, Tầng 26, Tòa nhà Bitexco Financial Tower, TP.HCM.",
+        "purpose": "- Tạo không gian kết nối và học hỏi kiến thức thực tế về điện toán đám mây (Cloud Computing) cho cộng đồng sinh viên công nghệ trẻ tại Sài Gòn.\n- Giao lưu trực tiếp với các chuyên gia thông qua hình thức hỏi đáp mở (Q&A), giúp sinh viên định hướng lộ trình phát triển sự nghiệp trong ngành Cloud.\n- Khởi động và lan tỏa tinh thần cho chuỗi sự kiện lớn sắp tới dành riêng cho sinh viên đam mê AWS.",
+        "highlights": "**Sức nóng từ cộng đồng sinh viên trẻ**\nSự kiện đã thu hút sự góp mặt của đông đảo các bạn sinh viên đam mê công nghệ đến từ khắp nơi trên địa bàn TP.HCM. Bầu không khí năng động và nhiệt huyết của tuổi trẻ đã bao trùm toàn bộ văn phòng AWS ngay từ những phút đầu tiên.\n\n**Phiên thảo luận \"Không Có Hồi Kết\"**\nĐiểm sáng đặc biệt và đáng nhớ nhất của buổi chia sẻ chính là phần trao đổi hỏi đáp. Các bạn sinh viên đã liên tục đặt ra những câu hỏi vô cùng thực tế và sắc bén. Chủ đề trải rộng từ những định hướng cơ bản cho người mới bắt đầu (fresher) cho đến các thắc mắc chuyên môn sâu về kiến trúc Cloud. Sự nhiệt tình này khiến phần Q&A diễn ra sôi nổi như \"không có hồi kết\".\n\n**Sân chơi kiến thức đầy hào hứng**\nCuối buổi sự kiện là phần mini-game Quiz. Không chỉ giúp mọi người ôn lại các kiến thức vừa được nghe, phần game này còn nhận được sự hưởng ứng nồng nhiệt, mang lại tiếng cười và sự gắn kết lớn cho cả hội trường.",
+        "learnings": "- **Góc nhìn đa chiều:** Lắng nghe câu hỏi của những bạn sinh viên khác giúp tôi nhận ra nhiều khía cạnh thực tế mà bản thân chưa từng nghĩ tới khi tự học.\n- **Định hướng rõ ràng hơn:** Các câu trả lời từ chuyên gia đã giúp tôi củng cố lại lộ trình học tập và chuyên môn hóa kỹ năng Cloud của mình trong thời gian tới.\n\n- **Tinh thần chủ động đặt câu hỏi:** Từ sự kiện này, tôi nhận ra tầm quan trọng của việc chủ động đào sâu vấn đề. Tôi sẽ tích cực thảo luận và đặt các câu hỏi \"khó\" hơn cho mentor trong quá trình thực hiện dự án FCAJ Buildrathon của nhóm.\n- **Mở rộng tư duy giải quyết vấn đề:** Áp dụng những kiến thức chuyên môn lượm lặt được từ buổi Q&A vào việc tối ưu hóa kiến trúc AWS hiện tại của đồ án.",
+        "experience": "Được hòa mình vào sự kiện Cloud Mastery thực sự là một trải nghiệm mang lại cho tôi cảm giác **vô cùng hào hứng**.\n\n**Nguồn năng lượng tích cực**\nGặp gỡ những người bạn đồng trang lứa mang trong mình cùng một niềm đam mê công nghệ cháy bỏng đã tiếp thêm cho tôi một nguồn động lực to lớn. Khát khao học hỏi của mọi người xung quanh khiến tôi cảm thấy mình cần phải nỗ lực nhiều hơn nữa.\n\n**Chờ đón những hành trình mới**\nSự kiện khép lại nhưng lại mở ra một sự háo hức mới khi tôi nhận được \"thông tin rò rỉ\" về buổi Workshop AWS Student Community Day Vietnam 2026 sẽ diễn ra vào cuối tuần. Đây chắc chắn là một cái hẹn không thể bỏ lỡ!\n\n\nSự kiện Cloud Mastery không chỉ là nơi dung nạp kiến thức, mà còn là ngọn lửa truyền nhiệt huyết, nhắc nhở tôi rằng trên hành trình chinh phục Cloud, tôi không hề đơn độc!"
+      }
+    },
+    {
+      "num": 6,
+      "photos": [
+        {
+          "url": "static/images/4-EventParticipated/4.6-Event6/event6-1.png",
+          "caption": "Hình ảnh sự kiện 6 (#1)",
+          "captionEn": "Event 6 Photo #1"
+        },
+        {
+          "url": "static/images/4-EventParticipated/4.6-Event6/event6-2.png",
+          "caption": "Hình ảnh sự kiện 6 (#2)",
+          "captionEn": "Event 6 Photo #2"
+        }
+      ],
+      "en": {
+        "name": "AWS Student Community Day Vietnam 2026",
+        "date": "08:30, November 21, 2026",
+        "location": "26th Floor, Bitexco Tower, 02 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City",
+        "role": "Attendee",
+        "organizer": "- **Co-organizers:** ASBG SGU, HUFLIT, HCMUTE, and PTIT.\n- **Attendees:** AWS experts, speakers, the Organizing Committee, and a large number of tech students in Ho Chi Minh City.\n- **Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City.\n- **Date & Time:** Saturday morning, November 21, 2026.\n- **Role:** Member (or Organizer/Attendee) from ASBG SGU.",
+        "purpose": "- To build a dynamic student technology community, fostering active learning and connecting young people passionate about Cloud Computing and Artificial Intelligence (AI).\n- To create a space for students to access practical knowledge from experts and spread an academic spirit among university clubs.\n- To mark a special milestone as the largest annual event of the AWS Student Builder Group SGU (ASBG SGU), organized in collaboration with HUFLIT, HCMUTE, and PTIT.",
+        "highlights": "**Gaining Practical Knowledge**\nThe event provided Builders with a valuable opportunity to listen to in-depth sharing about security in enterprise cloud environments, along with inspiring stories about mentoring and developing the next generation of young developers.\n\n**Spreading the Academic Spirit Across Universities**\nRepresentatives from the four AWS Student Builder Groups (HUFLIT, HCMUTE, PTIT, SGU) delivered diverse presentations, sharing their unique technological perspectives and knowledge. This was a platform for student communities to prove their capabilities, proactive spirit, and burning passion for learning.\n\n**Interaction, Experience, and Bonding**\nBeyond theory, the auditorium's atmosphere was energized by two minigames: \"Quiz Quest\" and \"Word Quest.\" These lively interactions brought not only joy and attractive prizes but also broke the ice among students from different universities.",
+        "learnings": "- **Technical Knowledge:** Grasped the core concepts of Cloud security when applied to real-world enterprise environments.\n- **Community Collaboration Skills:** Understood the value of networking, cooperation, and a sense of responsibility when co-organizing a large-scale event with other institutions (HUFLIT, HCMUTE, PTIT).\n\n- **Applying Security Standards:** Integrating the enterprise Cloud security knowledge just acquired into auditing and optimizing the system (especially regarding access management and sensitive data) in my current internship project.\n- **Teamwork Skills:** Utilizing the collaborative and effective communication skills honed during the event coordination to work seamlessly with internship teammates in solving technical challenges.",
+        "experience": "The event was an incredibly proud and moving memory, marking a step of growth for both myself and ASBG SGU.\n\n**The Pride of an Insider**\nThe three-hour event was the culmination of a long process of effort, coordination, and dedication from the entire Organizing Committee. Witnessing the enthusiasm of the participating students made all the hard work feel completely worthwhile.\n\n**Borderless Connections**\nThe event created an excellent space to meet students, speakers, and like-minded individuals. The sideline conversations not only expanded my network but also opened up promising opportunities for future collaborations.\n\n\nAlthough the three-hour journey has ended, the academic fire, knowledge, and connections forged will undoubtedly continue to spread. See you again, Builders, on our next journey!"
+      },
+      "vi": {
+        "name": "AWS Student Community Day Vietnam 2026",
+        "date": "08:30, 21/11/2026",
+        "location": "Tầng 26, Tháp Bitexco, 02 Hải Triều, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+        "role": "Người tham dự",
+        "organizer": "- **Đơn vị đồng tổ chức:** ASBG SGU, HUFLIT, HCMUTE và PTIT.\n- **Thành phần tham dự:** Các chuyên gia AWS, diễn giả, Ban tổ chức và đông đảo sinh viên công nghệ tại TP.HCM.\n- **Địa điểm:** Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh.\n- **Thời gian:** Sáng thứ Bảy, ngày 21/11/2026.\n- **Vai trò:** Thành viên (hoặc Ban tổ chức/Người tham dự) từ ASBG SGU.",
+        "purpose": "- Xây dựng một cộng đồng sinh viên công nghệ năng động, chủ động học hỏi và kết nối những người trẻ đam mê Cloud Computing và Trí tuệ nhân tạo (AI).\n- Tạo không gian để sinh viên tiếp cận kiến thức thực tiễn từ chuyên gia và lan tỏa tinh thần học thuật giữa các câu lạc bộ.\n- Đánh dấu một cột mốc đặc biệt và quy mô nhất trong năm của AWS Student Builder Group SGU (ASBG SGU) khi phối hợp cùng các trường HUFLIT, HCMUTE và PTIT.",
+        "highlights": "**Tiếp cận kiến thức từ thực tiễn**\nSự kiện đã mang đến cho các Builders cơ hội quý giá để lắng nghe chia sẻ chuyên sâu về chủ đề bảo mật trong môi trường điện toán đám mây doanh nghiệp, cùng với những câu chuyện truyền cảm hứng về việc đồng hành, phát triển thế hệ lập trình viên trẻ.\n\n**Lan tỏa tinh thần học thuật giữa các trường**\nĐại diện từ 4 AWS Student Builder Group (HUFLIT, HCMUTE, PTIT, SGU) đã lần lượt mang đến các phần trình bày đa dạng, chia sẻ góc nhìn và kiến thức công nghệ riêng biệt. Đây là sân chơi để các cộng đồng sinh viên chứng minh năng lực, tinh thần chủ động và ngọn lửa đam mê học hỏi.\n\n**Tương tác, trải nghiệm và gắn kết**\nKhông chỉ có lý thuyết, bầu không khí hội trường được khuấy động bởi hai minigame \"Quiz Quest\" và \"Word Quest\". Những khoảnh khắc giao lưu sôi nổi này không chỉ mang đến niềm vui, những phần quà hấp dẫn mà còn phá vỡ khoảng cách giữa các sinh viên đến từ nhiều trường khác nhau.",
+        "learnings": "- **Kiến thức chuyên môn:** Nắm bắt được tư duy cốt lõi về bảo mật trên nền tảng Cloud khi áp dụng vào môi trường doanh nghiệp thực tế.\n- **Kỹ năng làm việc cộng đồng:** Hiểu được giá trị của sự kết nối, hợp tác và tinh thần trách nhiệm khi cùng các đơn vị khác (HUFLIT, HCMUTE, PTIT) tổ chức thành công một sự kiện quy mô lớn.\n\n- **Áp dụng tiêu chuẩn bảo mật:** Đưa những kiến thức về bảo mật Cloud doanh nghiệp vừa học được vào việc kiểm tra và tối ưu hóa hệ thống (nhất là việc quản lý quyền truy cập và dữ liệu nhạy cảm) trong đồ án/dự án đang thực hiện.\n- **Kỹ năng làm việc nhóm (Teamwork):** Phát huy tinh thần hợp tác, giao tiếp hiệu quả đã rèn luyện được từ sự kiện vào việc phối hợp với các thành viên trong nhóm thực tập để giải quyết các bài toán kỹ thuật.",
+        "experience": "Sự kiện là một kỷ niệm vô cùng đáng tự hào và xúc động, đánh dấu một bước trưởng thành của bản thân cũng như của ASBG SGU.\n\n**Niềm tự hào của người trong cuộc**\nBa tiếng đồng hồ diễn ra sự kiện là kết quả của một quá trình dài nỗ lực, phối hợp và tâm huyết của toàn bộ Ban Tổ chức. Nhìn thấy sự hào hứng của các bạn sinh viên tham dự, bản thân tôi cảm thấy những công sức bỏ ra hoàn toàn xứng đáng.\n\n**Sự kết nối không biên giới**\nSự kiện đã tạo ra một không gian tuyệt vời để gặp gỡ các sinh viên, diễn giả và những người chung chí hướng. Những cuộc trao đổi bên lề không chỉ giúp mở rộng mạng lưới quan hệ (networking) mà còn mở ra những cơ hội hợp tác đầy hứa hẹn trong tương lai.\n\n\nDù hành trình 3 tiếng đã khép lại, nhưng ngọn lửa học thuật, những kiến thức và kết nối được tạo ra sẽ tiếp tục lan tỏa. Hẹn gặp lại các Builders trên những hành trình tiếp theo!"
+      }
+    }
+  ],
+  "selfEvaluation": {
+    "ratings": {
+      "1": "fair",
+      "2": "fair",
+      "3": "good",
+      "4": "good",
+      "5": "average",
+      "6": "fair",
+      "7": "fair",
+      "8": "good",
+      "9": "good",
+      "10": "fair",
+      "11": "good",
+      "12": "good"
+    },
+    "en": {
+      "narrative": "During my internship at **Amazon Web Services (AWS) - First Cloud AI Journey (FCAJ) Program** from **September 2026** to **December 2026**, I had the opportunity to learn, practice, and apply the academic knowledge acquired at university to a real-world working environment.  \n\nI participated in **researching Cloud architecture, completing a series of in-depth AWS hands-on labs, and developing the FCAJ Buildrathon project (a Serverless AI application)**. Through these activities, I significantly improved my skills in **Infrastructure as Code (IaC) deployment, CI/CD pipeline setup, Cost Optimization (FinOps), as well as teamwork, problem analysis, and technical reporting**.  \n\nRegarding my professional demeanor, I always strive to fulfill my duties well, proactively research documentation, and actively communicate with colleagues and mentors to enhance work efficiency.\n\nTo objectively reflect on my internship journey, I would like to self-evaluate based on the following criteria:",
+      "improvement": "- **Time Management and Discipline:** Need to cultivate stricter personal discipline and manage time more effectively to strictly comply with all rules, regulations, and organizational workflows.\n- **Problem-Solving Skills:** Need to improve troubleshooting skills on actual systems. Instead of looking for temporary workarounds, I need to learn how to dig deeper to find the root cause and provide more permanent solutions.\n- **Communication and Situational Awareness:** Need to proactively practice communicating and presenting technical issues more confidently, clearly, and tactfully in everyday office environments, and learn to adapt flexibly to unexpected situations."
+    },
+    "vi": {
+      "narrative": "Trong suốt thời gian thực tập tại **Amazon Web Services (AWS) - Chương trình First Cloud AI Journey (FCAJ)** từ **tháng 09/2026** đến **tháng 12/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  \n\nTôi đã tham gia **nghiên cứu kiến trúc Cloud, thực hành chuỗi Lab chuyên sâu của AWS và phát triển đồ án FCAJ Buildrathon (ứng dụng AI Serverless)**. Qua đó, tôi cải thiện rõ rệt các kỹ năng **triển khai hạ tầng dưới dạng mã (IaC), thiết lập luồng CI/CD, tối ưu hóa chi phí (FinOps), cũng như kỹ năng làm việc nhóm, phân tích vấn đề và viết báo cáo kỹ thuật**.  \n\nVề tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, chủ động tìm tòi nghiên cứu tài liệu và tích cực trao đổi với đồng nghiệp, mentor để nâng cao hiệu quả công việc.\n\nĐể phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:",
+      "improvement": "- **Quản lý thời gian và tính kỷ luật:** Cần rèn luyện tính kỷ luật cá nhân khắt khe hơn, quản lý quỹ thời gian hiệu quả để tuân thủ nghiêm chỉnh mọi nội quy, quy định và tiến độ làm việc của tổ chức.\n- **Tư duy giải quyết vấn đề (Problem-solving):** Cần cải thiện kỹ năng phân tích lỗi (troubleshooting) trên hệ thống thực tế. Thay vì chỉ tìm cách khắc phục tạm thời, bản thân cần học cách đào sâu tìm ra nguyên nhân gốc rễ (root-cause) để đưa ra giải pháp triệt để hơn.\n- **Kỹ năng giao tiếp và xử lý tình huống:** Cần chủ động rèn luyện cách giao tiếp, trình bày vấn đề chuyên môn một cách tự tin, rõ ràng, tinh tế hơn trong môi trường công sở hằng ngày và biết cách linh hoạt ứng phó khi gặp các tình huống phát sinh ngoài dự kiến."
+    }
+  },
+  "feedback": {
+    "en": {
+      "env": "The environment at FCAJ is truly dynamic and embodies the \"builder\" spirit. Having access to co-working spaces and attending in-person events at the AWS office (Bitexco) provided a highly professional feel. The other interns are also extremely passionate, creating a very vibrant academic atmosphere.",
+      "mentor": "I am very grateful to the mentors. Their guidance isn't about micromanaging or just handing over pre-written code; it's about provoking architectural thinking (like when reviewing our team's MediMind AI project) and teaching us how to navigate AWS Documentation. The team admins are also very attentive in keeping us updated on events and lab progress.",
+      "relevance": "It aligns perfectly and even goes far beyond my university curriculum. School provides the foundation in AI, but FCAJ taught me how to bring those AI models to a real-world Cloud environment (Serverless, Docker, ECS) so they can serve thousands of users, rather than just running locally on my laptop.",
+      "learning": "The amount of knowledge I've absorbed over the past 3 months probably equals a year of self-study. I learned not only technical skills (AWS CloudFormation, CI/CD, FinOps) but also remote teamwork, how to pitch technical ideas, and the \"Customer Obsession\" mindset from AWS events.",
+      "culture": "Team spirit was most evident during the days our group was rushing to meet the FCAJ Buildrathon deadline. Despite facing tough infrastructure deployment errors, no one got discouraged; we were willing to stay online late into the night to debug together. The knowledge-sharing culture within the AWS Study Group community is also a fantastic highlight.",
+      "policies": "Being provided with an AWS account (along with Credits) to freely practice Labs without worrying about costs is an incredible benefit for students. Furthermore, the t-shirts and swags from Meetups and AWS Community Days served as a huge morale booster.",
+      "q2": "The shift in my mindset. I transitioned from merely coding features to actively considering how a system is deployed, how it is secured (IAM, WAF), and how much it will cost to maintain monthly (FinOps).\n\n**What the program could improve:** I think the program could add a few live \"Troubleshooting\" workshops. Sometimes students get stuck on very minor errors (like misconfiguring a Security Group or IAM Role) and have to struggle for quite a while. A dedicated session for common pitfalls would save a lot of time.",
+      "recommend": "100% yes. This is not just an internship to get a stamp for a school report; it's a real stepping stone into the Cloud and DevOps industry. The environment, knowledge, and network gained from FCAJ are invaluable for students.\n\nI hope in future seasons, the organizing committee can create smaller, specialized \"Study Groups\" (around 5-7 people) based on specific topics right from the beginning of the course (e.g., AI/ML group, Serverless group, Container group). This would make it easier for students with similar goals to interact and cross-discuss.\n\nThank you to FCAJ and the AWS Student Builder Group community for creating such a high-quality technology playground for students. \"Now Go Build\"!"
+    },
+    "vi": {
+      "env": "Môi trường tại FCAJ thực sự năng động và mang đậm tinh thần của những \"builders\". Việc được tham gia vào các không gian chung và trực tiếp tham dự các sự kiện tại văn phòng AWS (Bitexco) mang lại cho mình cảm giác rất chuyên nghiệp. Các bạn thực tập sinh khác cũng rất nhiệt huyết, tạo ra một bầu không khí học thuật cực kỳ sôi nổi.",
+      "mentor": "Mình rất biết ơn các anh chị mentor. Cách các anh chị hướng dẫn không phải là cầm tay chỉ việc hay ném cho một đoạn code có sẵn, mà là gợi mở tư duy kiến trúc (như khi review dự án MediMind AI của nhóm mình) và hướng dẫn cách đọc Docs của AWS. Team admin cũng rất sát sao trong việc cập nhật thông tin sự kiện và tiến độ bài Lab.",
+      "relevance": "Rất phù hợp và thậm chí còn đi trước chương trình học của mình khá nhiều. Kiến thức trên trường cho mình nền tảng về AI, nhưng FCAJ dạy mình cách đưa mô hình AI đó lên môi trường Cloud thực tế (Serverless, Docker, ECS) để nó có thể chạy được cho hàng ngàn người dùng thay vì chỉ chạy local trên máy tính.",
+      "learning": "Lượng kiến thức mình thu nạp được trong 3 tháng qua có lẽ bằng cả một năm tự học. Mình không chỉ học về kỹ thuật (AWS CloudFormation, CI/CD, FinOps) mà còn học được kỹ năng làm việc nhóm từ xa, cách trình bày một ý tưởng kỹ thuật và tư duy \"Customer Obsession\" từ các sự kiện của AWS.",
+      "culture": "Tinh thần đồng đội thể hiện rõ nhất qua những ngày nhóm chạy deadline cho FCAJ Buildrathon. Mặc dù gặp nhiều lỗi khó nhằn khi triển khai hạ tầng, nhưng mọi người không ai nản lòng, sẵn sàng online đến khuya để cùng nhau debug. Văn hóa chia sẻ kiến thức trong cộng đồng AWS Study Group cũng là một điểm sáng tuyệt vời.",
+      "policies": "Việc được cấp tài khoản AWS (kèm Credit) để thoải mái thực hành các bài Lab mà không lo về chi phí là một phúc lợi quá tuyệt vời đối với sinh viên. Hơn nữa, những chiếc áo thun, quà tặng từ các buổi Meetup hay AWS Community Day cũng là nguồn động viên tinh thần rất lớn.",
+      "q2": "Sự thay đổi về mặt tư duy. Từ việc chỉ biết code tính năng, giờ mình đã biết nghĩ đến việc hệ thống đó deploy như thế nào, bảo mật (IAM, WAF) ra sao và chi phí duy trì hàng tháng tốn bao nhiêu (FinOps).\n\n**Đề xuất cải thiện:** Mình nghĩ chương trình có thể bổ sung thêm một vài buổi workshop \"Troubleshooting\" trực tiếp. Đôi khi sinh viên mắc kẹt ở những lỗi rất nhỏ (như cấu hình sai Security Group hay IAM Role) nhưng phải tự mò mẫm khá lâu. Nếu có một buổi chuyên giải đáp các lỗi thường gặp thì sẽ tiết kiệm được nhiều thời gian hơn.",
+      "recommend": "Chắc chắn 100% là có. Đây không chỉ là một kỳ thực tập để lấy mộc báo cáo, mà là một bước đệm thực sự để bước chân vào ngành Cloud và DevOps. Môi trường, kiến thức và network nhận được từ FCAJ là vô giá đối với sinh viên.\n\nHy vọng ở các mùa sau, BTC có thể tạo thêm các \"Study Group\" nhỏ (tầm 5-7 người) theo từng chủ đề chuyên sâu ngay từ đầu khóa (ví dụ: nhóm chuyên AI/ML, nhóm chuyên Serverless, nhóm chuyên Container) để các bạn có cùng định hướng dễ dàng trao đổi và thảo luận chéo với nhau hơn.\n\nCảm ơn FCAJ và cộng đồng AWS Student Builder Group đã tạo ra một sân chơi công nghệ quá chất lượng cho sinh viên. \"Now Go Build\"!"
+    }
+  },
+  "studentInfo": {
+    "fullName": "Lê Nguyễn Trường Vũ",
+    "studentId": "",
+    "className": "FCAJ-FPT-SEASON04",
+    "phone": "0375750107",
+    "email": "vulenguyentruong@gmail.com",
+    "avatarDataUrl": "static/images/avatar.png",
+    "en": {
+      "university": "FPT University",
+      "major": "Artificial Intelligence",
+      "company": "Amazon Web Services Viet Nam Company Limited",
+      "position": "Workforce Bootcamp - First Cloud AI Journey",
+      "duration": "From 14/09/2026 to 14/12/2026"
+    },
+    "vi": {
+      "university": "Đại học FPT",
+      "major": "Trí tuệ nhân tạo",
+      "company": "Công ty TNHH Amazon Web Services Viet Nam",
+      "position": "Workforce Bootcamp - First Cloud AI Journey",
+      "duration": "Từ ngày 14/09/2026 đến ngày 14/12/2026"
+    }
+  },
+  "currentWeek": 12
+}

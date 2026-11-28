@@ -1,9 +1,4 @@
 ---
-report_key: "blogEntries"
-report_index: 1
-report_language: "en"
-report_shared: {"num": 2}
-report_fields: {"title": "DATA SECURITY CHALLENGE WITH S3, KMS, CLOUDTRAIL & ATHENA", "summary": "Taking an app to Production means security is always one of the biggest headaches for developers. The ultimate question is: how do you store sensitive data in the cloud securely (encrypted) while pinpointing exactly who accessed your data?"}
 title: "Blog 2"
 date: 2026-11-02
 weight: 2

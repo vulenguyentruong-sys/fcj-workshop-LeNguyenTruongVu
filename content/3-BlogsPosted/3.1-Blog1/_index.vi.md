@@ -1,9 +1,4 @@
 ---
-report_key: "blogEntries"
-report_index: 0
-report_language: "vi"
-report_shared: {"num": 1}
-report_fields: {"title": "XÂY DỰNG ỨNG DỤNG AI TRÊN AWS: KẾT HỢP AMAZON BEDROCK, LAMBDA VÀ API GATEWAY", "summary": "Trong quá trình phát triển các ứng dụng AI hiện nay, việc tích hợp một mô hình ngôn ngữ lớn (LLM) vào hệ thống không còn là điều quá xa lạ. Tuy nhiên, làm thế nào để xây dựng một kiến trúc vừa có khả năng mở rộng, vừa dễ quản lý và đảm bảo hiệu suất hoạt động?"}
 title: "Blog 1"
 date: 2026-10-31
 weight: 1

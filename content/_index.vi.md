@@ -1,8 +1,4 @@
 ---
-report_key: "studentInfo"
-report_language: "vi"
-report_shared: {"fullName": "Lê Nguyễn Trường Vũ", "studentId": "", "className": "FCAJ-FPT-SEASON04", "phone": "0375750107", "email": "vulenguyentruong@gmail.com", "avatarDataUrl": "static/images/avatar.png"}
-report_fields: {"university": "Đại học FPT", "major": "Trí tuệ nhân tạo", "company": "Công ty TNHH Amazon Web Services Viet Nam", "position": "Workforce Bootcamp - First Cloud AI Journey", "duration": "Từ ngày 14/09/2026 đến ngày 14/12/2026"}
 title: "Báo cáo thực tập"
 date: 2026-09-14
 weight: 1

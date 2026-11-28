@@ -1,9 +1,4 @@
 ---
-report_key: "blogEntries"
-report_index: 2
-report_language: "en"
-report_shared: {"num": 3}
-report_fields: {"title": "DECOUPLING FRONTEND & BACKEND CI/CD PIPELINES ON AWS", "summary": "When building Serverless applications, establishing a flexible Continuous Integration and Continuous Deployment (CI/CD) workflow is absolutely crucial. Instead of relying on third-party tools, an approach utilizing a full suite of AWS native services (CodePipeline, CodeBuild, CloudFormation...) provides high synchronization. The highlight of this architecture is the complete decoupling between the static interface deployment pipeline and the infrastructure update pipeline."}
 title: "Blog 3"
 date: 2026-11-09
 weight: 3

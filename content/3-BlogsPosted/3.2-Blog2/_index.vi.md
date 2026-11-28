@@ -1,9 +1,4 @@
 ---
-report_key: "blogEntries"
-report_index: 1
-report_language: "vi"
-report_shared: {"num": 2}
-report_fields: {"title": "BÀI TOÁN BẢO MẬT DỮ LIỆU VỚI S3, KMS, CLOUDTRAIL & ATHENA", "summary": "Đưa app lên Production thì bảo mật lúc nào cũng là bài toán làm anh em dev đau đầu nhất. Câu hỏi đặt ra là: làm sao để lưu trữ data nhạy cảm trên mây vừa an toàn (mã hóa), lại vừa nắm được chính xác ai vừa đụng vào data của mình?"}
 title: "Blog 2"
 date: 2026-11-02
 weight: 2

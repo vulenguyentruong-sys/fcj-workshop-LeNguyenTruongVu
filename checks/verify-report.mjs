@@ -23,7 +23,7 @@ function assertExists(relPath, context) {
 }
 
 // 1. Check root layout has no Hugo/junk files and has required SPA files
-const requiredRoot = ['.github/workflows/pages.yml', '.gitignore', '.nojekyll', '404.html', 'README.md', 'index.html', 'package.json'];
+const requiredRoot = ['.github/workflows/pages.yml', '.gitignore', '.nojekyll', '404.html', 'README.md', 'index.html', 'package.json', 'static/report-data.json'];
 for (const f of requiredRoot) {
   assertExists(f, 'root');
 }
@@ -58,15 +58,15 @@ if (!pathsMatch) {
     window: { addEventListener: () => {} },
     fetch: (rel) => {
       const full = path.join(ROOT, rel);
-      if (!fs.existsSync(full)) return Promise.resolve({ ok: false, status: 404, text: async () => '' });
-      return Promise.resolve({ ok: true, status: 200, text: async () => fs.readFileSync(full, 'utf8') });
+      if (!fs.existsSync(full)) return Promise.resolve({ ok: false, status: 404, text: async () => '', json: async () => ({}) });
+      const raw = fs.readFileSync(full, 'utf8');
+      return Promise.resolve({ ok: true, status: 200, text: async () => raw, json: async () => JSON.parse(raw) });
     },
   };
   vm.createContext(sandbox);
   vm.runInContext(runtimeCode, sandbox);
   await vm.runInContext('reportReady', sandbox).catch(err => fail(`reportReady rejected: ${err.message}`));
 
-  const docs = [];
   for (const relPath of reportPaths) {
     if (!assertExists(relPath, 'reportPaths')) continue;
     const text = readText(relPath);
@@ -78,18 +78,19 @@ if (!pathsMatch) {
       continue;
     }
     const meta = parsed.metadata;
+    const isProposalOrWorkshop = relPath.startsWith('content/2-Proposal/') || relPath.startsWith('content/5-Workshop/');
+    if (!isProposalOrWorkshop && Object.keys(meta).length > 0) {
+      fail(`Unexpected report_* frontmatter in compact-table file: ${relPath}`);
+    }
     if (meta.report_key) {
       if (!meta.report_language) fail(`Missing report_language in ${relPath}`);
       if (meta.report_fields === undefined) fail(`Missing report_fields in ${relPath}`);
     }
-    docs.push({ path: relPath, ...parsed });
   }
 
-  let assembled;
-  try {
-    assembled = sandbox.assembleReport(docs);
-  } catch (err) {
-    fail(`assembleReport failed: ${err.message}`);
+  const assembled = vm.runInContext('app.data', sandbox);
+  if (!assembled) {
+    fail('app.data was not assembled by reportReady');
   }
 
   if (assembled) {

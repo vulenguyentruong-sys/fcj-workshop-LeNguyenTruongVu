@@ -1,9 +1,4 @@
 ---
-report_key: "blogEntries"
-report_index: 0
-report_language: "en"
-report_shared: {"num": 1}
-report_fields: {"title": "BUILDING AI APPLICATIONS ON AWS: COMBINING AMAZON BEDROCK, LAMBDA, AND API GATEWAY", "summary": "In the current landscape of AI application development, integrating a Large Language Model (LLM) into a system is no longer a novel concept. However, the challenge lies in building an architecture that is scalable, easy to manage, and guarantees high operational performance."}
 title: "Blog 1"
 date: 2026-10-31
 weight: 1

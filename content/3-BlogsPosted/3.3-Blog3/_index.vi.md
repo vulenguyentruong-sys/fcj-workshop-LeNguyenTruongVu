@@ -1,9 +1,4 @@
 ---
-report_key: "blogEntries"
-report_index: 2
-report_language: "vi"
-report_shared: {"num": 3}
-report_fields: {"title": "TÁCH BẠCH LUỒNG CI/CD CHO FRONTEND & BACKEND TRÊN AWS", "summary": "Khi xây dựng ứng dụng Serverless, việc thiết lập một quy trình Tích hợp và Triển khai liên tục (CI/CD) linh hoạt là cực kỳ quan trọng. Thay vì sử dụng các công cụ bên thứ ba, hướng tiếp cận sử dụng trọn bộ dịch vụ native của AWS (CodePipeline, CodeBuild, CloudFormation...) mang lại sự đồng bộ cao. Điểm nhấn của kiến trúc này là sự phân tách hoàn toàn giữa luồng deploy giao diện tĩnh và luồng cập nhật hạ tầng."}
 title: "Blog 3"
 date: 2026-11-09
 weight: 3
