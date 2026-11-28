@@ -1,0 +1,12 @@
+{
+  "name": "fcj-workshop-truongvu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AWS First Cloud AI Journey (FCAJ) Internship Report & MediMind Clinical AI Workshop — Le Nguyen Truong Vu",
+  "scripts": {
+    "check": "node checks/verify-report.mjs",
+    "test": "node checks/verify-report.mjs",
+    "serve": "npx --yes serve ."
+  }
+}
