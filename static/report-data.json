@@ -948,91 +948,6 @@
         ],
         "achievements": "- Nắm vững các mô hình tính phí của AWS và cách thiết lập chiến lược tối ưu hóa chi phí (FinOps) hiệu quả cho dự án.\n- Hiểu rõ sự khác biệt cốt lõi về tính linh hoạt và mức độ cam kết giữa Compute Savings Plans, EC2 Instance Savings Plans và Standard/Convertible Reserved Instances.\n- Biết cách tận dụng AWS Cost Explorer để phân tích lịch sử sử dụng tài nguyên (historical usage) và nhận các đề xuất tiết kiệm chi phí tự động từ AWS một cách chính xác.\n- Nắm được cách áp dụng mô hình Reserved DB Instances để giảm thiểu đáng kể chi phí duy trì cơ sở dữ liệu Amazon RDS so với mức giá On-Demand.\n- Củng cố tư duy thiết kế kiến trúc tiết kiệm chi phí (Cost Optimization Pillar) trong AWS Well-Architected Framework, áp dụng trực tiếp để tối ưu hóa hạ tầng của đồ án FCAJ."
       }
-    },
-    {
-      "weekNum": 12,
-      "en": {
-        "objectives": "- Practice auditing, extracting, and performing in-depth Cost and Usage Analysis on AWS.\n- Clean up all unnecessary lab resources to optimize project costs.\n- Collaborate with team members to finalize the final internship project and prepare for the final presentation and evaluation.",
-        "tasks": [
-          {
-            "day": "Mon",
-            "desc": "- Read the overview of the Cost Analysis lab.\n- Prepare the environment, resources, and establish the prerequisites for the workshop.",
-            "start": "11/30/2026",
-            "end": "11/30/2026",
-            "ref": "<https://000040.awsfcaj.com/>\n<https://000040.awsfcaj.com/1-introduce/>\n<https://000040.awsfcaj.com/2-prerequiste/>"
-          },
-          {
-            "day": "Tue",
-            "desc": "- **Cost and Usage Analysis Practice:**\n- Deep dive into billing data, break down costs by service, and evaluate resource utilization efficiency.",
-            "start": "12/01/2026",
-            "end": "12/01/2026",
-            "ref": "<https://000040.awsfcaj.com/3-costandusageanalysis/>"
-          },
-          {
-            "day": "Wed",
-            "desc": "- Clean up lab resources to prevent any unexpected charges.\n- Conduct a team meeting to align on the final action items for the internship project (FCAJ Buildrathon).",
-            "start": "12/02/2026",
-            "end": "12/02/2026",
-            "ref": "<https://000040.awsfcaj.com/4-cleanup/>\nInternal Team"
-          },
-          {
-            "day": "Thu",
-            "desc": "- **Finalizing the Final Project:**\n- Integrate modules, fix bugs, and optimize the system.\n- Apply security and cost optimization best practices (learned in previous weeks) to the project's architecture.",
-            "start": "12/03/2026",
-            "end": "12/03/2026",
-            "ref": "Team Project Docs"
-          },
-          {
-            "day": "Fri",
-            "desc": "- **Reporting & Presentation:**\n- Finalize the technical documentation.\n- Write the Demo script and conduct a dry run of the project presentation for the mentors/judges.",
-            "start": "12/04/2026",
-            "end": "12/04/2026",
-            "ref": "Team Project Docs"
-          }
-        ],
-        "achievements": "- Successfully completed the Cost and Usage Analysis lab, gaining the ability to interpret complex billing reports and pinpoint wasted resources on AWS.\n- Completely and safely cleaned up all practice lab environments.\n- Collaborated with the team to successfully finalize and package the final project, ensuring the Cloud/AI architecture runs stably, securely, and meets the internship program's evaluation criteria.\n- Fully prepared a professional documentation set and a visual Demo script, building confidence for the final project defense."
-      },
-      "vi": {
-        "objectives": "- Thực hành rà soát, trích xuất và phân tích chuyên sâu dữ liệu chi phí và sử dụng tài nguyên (Cost and Usage Analysis) trên AWS.\n- Dọn dẹp toàn bộ tài nguyên lab không cần thiết để tối ưu chi phí dự án.\n- Phối hợp cùng các thành viên trong nhóm hoàn thiện đồ án/project cuối kỳ thực tập, chuẩn bị cho buổi nghiệm thu và thuyết trình.",
-        "tasks": [
-          {
-            "day": "2",
-            "desc": "- Đọc tổng quan bài thực hành Phân tích chi phí.\n- Chuẩn bị môi trường, tài nguyên và thiết lập các điều kiện tiên quyết (Prerequisites) cho bài lab.",
-            "start": "30/11/2026",
-            "end": "30/11/2026",
-            "ref": "<https://000040.awsfcaj.com/>\n<https://000040.awsfcaj.com/1-introduce/>\n<https://000040.awsfcaj.com/2-prerequiste/>"
-          },
-          {
-            "day": "3",
-            "desc": "- **Thực hành Phân tích Chi phí (Cost and Usage Analysis):**\n- Phân tích sâu dữ liệu billing, bóc tách chi phí của từng dịch vụ và đánh giá hiệu quả sử dụng tài nguyên.",
-            "start": "01/12/2026",
-            "end": "01/12/2026",
-            "ref": "<https://000040.awsfcaj.com/3-costandusageanalysis/>"
-          },
-          {
-            "day": "4",
-            "desc": "- Dọn dẹp tài nguyên (Clean up) của bài lab để tránh phát sinh chi phí.\n- Họp nhóm thống nhất các hạng mục cuối cùng của Project thực tập (FCAJ Buildrathon).",
-            "start": "02/12/2026",
-            "end": "02/12/2026",
-            "ref": "<https://000040.awsfcaj.com/4-cleanup/>\nNội bộ nhóm"
-          },
-          {
-            "day": "5",
-            "desc": "- **Hoàn thiện Project cuối kỳ:**\n- Ghép nối các module, fix lỗi (bug) và tối ưu hóa hệ thống.\n- Áp dụng các kiến thức bảo mật và tối ưu chi phí (đã học các tuần trước) vào kiến trúc dự án.",
-            "start": "03/12/2026",
-            "end": "03/12/2026",
-            "ref": "Tài liệu Project nhóm"
-          },
-          {
-            "day": "6",
-            "desc": "- **Báo cáo & Thuyết trình:**\n- Hoàn thiện tài liệu báo cáo kỹ thuật (Documentation).\n- Viết kịch bản Demo và tổng duyệt phần thuyết trình đồ án với mentor/ban giám khảo.",
-            "start": "04/12/2026",
-            "end": "04/12/2026",
-            "ref": "Tài liệu Project nhóm"
-          }
-        ],
-        "achievements": "- Hoàn thành thành công bài thực hành Cost and Usage Analysis, biết cách đọc hiểu các báo cáo chi phí phức tạp và định vị được những tài nguyên đang lãng phí trên AWS.\n- Hoàn tất việc dọn dẹp các môi trường lab thực hành một cách an toàn.\n- Cùng nhóm hoàn thiện và đóng gói thành công đồ án cuối kỳ, đảm bảo kiến trúc Cloud/AI hoạt động ổn định, bảo mật và đáp ứng tốt tiêu chí đánh giá của chương trình thực tập.\n- Chuẩn bị sẵn sàng bộ tài liệu báo cáo chuyên nghiệp cùng kịch bản Demo trực quan, tự tin cho buổi bảo vệ đồ án."
-      }
     }
   ],
   "blogEntries": [
@@ -1362,5 +1277,5 @@
       "duration": "Từ ngày 14/09/2026 đến ngày 14/12/2026"
     }
   },
-  "currentWeek": 12
+  "currentWeek": 11
 }

@@ -33,7 +33,7 @@ Interactive bilingual (**Vietnamese / English**) internship report and hands-on 
 ├── checks/
 │   └── verify-report.mjs     # Zero-dependency integrity & image-link check
 ├── content/                  # Bilingual Markdown source (EN: _index.md | VI: _index.vi.md)
-│   ├── 1-Worklog/            # 12-week engineering & AWS lab journal (1.1 – 1.12)
+│   ├── 1-Worklog/            # 11-week engineering & AWS lab journal (1.1 – 1.11)
 │   ├── 2-Proposal/           # MediMind Clinical AI AWS Proposal, architecture, FinOps & 7-risk plan
 │   ├── 3-BlogsPosted/        # 3 AWS technical blogs published on AWS Study Group
 │   ├── 4-EventParticipated/  # 6 AWS community & career events attended (4.1 – 4.6)
@@ -67,7 +67,7 @@ Interactive bilingual (**Vietnamese / English**) internship report and hands-on 
 | # | Chapter | English | Tiếng Việt |
 | :---: | :--- | :--- | :--- |
 | **0** | **Student Profile & Report Index** | [Overview](content/_index.md) | [Tổng quan](content/_index.vi.md) |
-| **1** | **Worklog (12 Weeks)** | [1-Worklog](content/1-Worklog/_index.md) | [Nhật ký 12 tuần](content/1-Worklog/_index.vi.md) |
+| **1** | **Worklog (11 Weeks)** | [1-Worklog](content/1-Worklog/_index.md) | [Nhật ký 11 tuần](content/1-Worklog/_index.vi.md) |
 | **2** | **Project Proposal (MediMind Clinical AI)** | [2-Proposal](content/2-Proposal/_index.md) | [Bản đề xuất](content/2-Proposal/_index.vi.md) |
 | **3** | **Published Technical Blogs (3 Articles)** | [3-BlogsPosted](content/3-BlogsPosted/_index.md) | [Các bài blog đã đăng](content/3-BlogsPosted/_index.vi.md) |
 | **4** | **Events Participated (6 Events)** | [4-EventParticipated](content/4-EventParticipated/_index.md) | [Các sự kiện đã tham gia](content/4-EventParticipated/_index.vi.md) |

@@ -97,8 +97,8 @@ if (!pathsMatch) {
     if (!assembled.studentInfo?.avatarDataUrl || !assertExists(assembled.studentInfo.avatarDataUrl, 'studentInfo.avatarDataUrl')) {
       fail('studentInfo.avatarDataUrl missing or invalid');
     }
-    if ((assembled.worklogs || []).length !== 12) {
-      fail(`Expected 12 worklogs, got ${(assembled.worklogs || []).length}`);
+    if ((assembled.worklogs || []).length !== 11) {
+      fail(`Expected 11 worklogs, got ${(assembled.worklogs || []).length}`);
     }
     if ((assembled.blogEntries || []).length !== 3) {
       fail(`Expected 3 blogEntries, got ${(assembled.blogEntries || []).length}`);
@@ -228,4 +228,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log('PASS: All SPA paths, frontmatter JSON, 12 worklogs, 6 events, 3 blogs, 8 workshop chapters, avatar.png, and local image links verified.');
+console.log('PASS: All SPA paths, frontmatter JSON, 11 worklogs, 6 events, 3 blogs, 8 workshop chapters, avatar.png, and local image links verified.');
