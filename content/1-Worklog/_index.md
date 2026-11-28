@@ -29,5 +29,3 @@ On this page, I will summarize the entire process of my internship, hands-on lab
 **Week 10:** [Setting up automated CI/CD pipelines for Amazon ECS (GitLab, GitHub Actions, AWS CodeBuild)](./1.10-Week10/)
 
 **Week 11:** [Exploring cost optimization strategies (FinOps) with AWS Savings Plans and Reserved Instances](./1.11-Week11/)
-
-**Week 12:** [Practicing Cost and Usage Analysis and finalizing the end-of-term project/Buildrathon](./1.12-Week12/)
