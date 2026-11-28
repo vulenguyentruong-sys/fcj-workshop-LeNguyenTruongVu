@@ -39,7 +39,7 @@ For those who want to dive deeper and do some hands-on labs, here are some easy-
 2. **Enable S3 logging via CloudTrail:** [CloudTrail Logging](https://docs.aws.amazon.com/AmazonS3/latest/userguide/cloudtrail-logging.html)
 3. **Query CloudTrail logs with Athena:** [Querying CloudTrail Logs](https://docs.aws.amazon.com/athena/latest/ug/cloudtrail-logs.html)
 
-<img width="1330" height="596" alt="image" src="https://github.com/user-attachments/assets/97479c05-6a1d-424e-8ada-26052bbc0175" />
+![Blog 2 Diagram 1](../../../static/images/3-BlogsPosted/3.2-Blog2/blog2-1.png)
 
 🔗 **Discussion Link:** [Post on AWS Study Group VN](https://www.facebook.com/groups/660548818043427/user/100058180633098)
 

@@ -76,7 +76,7 @@ The combination of Amazon Bedrock, AWS Lambda, API Gateway, S3, and DynamoDB off
 
 Understanding the role and workflow of each service is a critical step before diving into the deployment of a real-world AI project.
 
-<img width="1301" height="960" alt="image" src="https://github.com/user-attachments/assets/433a06bf-b616-43e1-9468-d691400fe654" />
+![Blog 1 Diagram 1](../../../static/images/3-BlogsPosted/3.1-Blog1/blog1-1.png)
 
 
 🔗 **Discussion Link:** [Post on AWS Study Group VN](https://www.facebook.com/groups/660548818043427/user/100058180633098)

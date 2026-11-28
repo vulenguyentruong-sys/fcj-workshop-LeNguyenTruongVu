@@ -161,10 +161,22 @@ if (!pathsMatch) {
     } else {
       fail('Missing static/images/4-EventParticipated directory');
     }
+
+    // 4b. Verify static/images/3-BlogsPosted has folders 3.1-Blog1..3.3-Blog3 with non-empty images
+    const blogImgRoot = path.join(ROOT, 'static/images/3-BlogsPosted');
+    if (fs.existsSync(blogImgRoot)) {
+      const subdirs = fs.readdirSync(blogImgRoot, { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name).sort();
+      const expectedBlogDirs = ['3.1-Blog1', '3.2-Blog2', '3.3-Blog3'];
+      if (JSON.stringify(subdirs) !== JSON.stringify(expectedBlogDirs)) {
+        fail(`static/images/3-BlogsPosted dirs mismatch: got ${JSON.stringify(subdirs)}`);
+      }
+    } else {
+      fail('Missing static/images/3-BlogsPosted directory');
+    }
   }
 }
 
-// 5. Verify Markdown body local image links in _index*.md, 2-Proposal, 4-EventParticipated, 5-Workshop
+// 5. Verify Markdown body local image links in _index*.md, 2-Proposal, 3-BlogsPosted, 4-EventParticipated, 5-Workshop
 function walkMd(dir) {
   const out = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -175,12 +187,13 @@ function walkMd(dir) {
   return out;
 }
 
+const referencedBlogImgs = new Set();
 for (const mdPath of walkMd(path.join(ROOT, 'content'))) {
   const relMd = path.relative(ROOT, mdPath);
   const content = fs.readFileSync(mdPath, 'utf8');
   const body = content.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
 
-  if (relMd === 'content\\_index.md' || relMd === 'content\\_index.vi.md' || relMd === 'content/_index.md' || relMd === 'content/_index.vi.md' || relMd.includes('4-EventParticipated')) {
+  if (relMd === 'content\\_index.md' || relMd === 'content\\_index.vi.md' || relMd === 'content/_index.md' || relMd === 'content/_index.vi.md' || relMd.includes('3-BlogsPosted') || relMd.includes('4-EventParticipated')) {
     if (body.includes('github.com/user-attachments')) {
       fail(`External github user-attachments link still present in ${relMd}`);
     }
@@ -192,6 +205,8 @@ for (const mdPath of walkMd(path.join(ROOT, 'content'))) {
       const resolved = path.resolve(path.dirname(mdPath), target);
       if (!fs.existsSync(resolved)) {
         fail(`Broken markdown image in ${relMd}: ${m[1]}`);
+      } else if (relMd.includes('3-BlogsPosted')) {
+        referencedBlogImgs.add(path.normalize(path.relative(ROOT, resolved)));
       }
     }
   }

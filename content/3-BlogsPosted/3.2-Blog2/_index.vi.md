@@ -39,7 +39,7 @@ Team nào đang chạy đồ án **FCAJ Buildrathon** (nhất là các team làm
 2. **Bật ghi log S3 qua CloudTrail:** [CloudTrail Logging](https://docs.aws.amazon.com/AmazonS3/latest/userguide/cloudtrail-logging.html)
 3. **Athena query log CloudTrail:** [Querying CloudTrail Logs](https://docs.aws.amazon.com/athena/latest/ug/cloudtrail-logs.html)
 
-<img width="1330" height="596" alt="image" src="https://github.com/user-attachments/assets/6433bbae-4e1b-4873-a8f4-8411cecb791c" />
+![Sơ đồ Blog 2 (1)](../../../static/images/3-BlogsPosted/3.2-Blog2/blog2-1.png)
 
 🔗 **Discussion Link:** [Post on AWS Study Group VN](https://www.facebook.com/groups/660548818043427/user/100058180633098)
 

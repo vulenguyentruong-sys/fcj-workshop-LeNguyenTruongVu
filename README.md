@@ -44,6 +44,7 @@ Interactive bilingual (**Vietnamese / English**) internship report and hands-on 
 │   ├── images/
 │   │   ├── avatar.png
 │   │   ├── 2-Proposal/
+│   │   ├── 3-BlogsPosted/
 │   │   ├── 4-EventParticipated/
 │   │   └── 5-Workshop/
 │   ├── fcaj-port.js

@@ -32,9 +32,9 @@ Các điểm chính cần nắm về luồng CI/CD Backend:
 
 **Hình ảnh**
 
-<img width="1085" height="620" alt="image" src="https://github.com/user-attachments/assets/8c650c79-4610-4fdc-8fc5-946b55ff83d6" />
+![Sơ đồ Blog 3 (1)](../../../static/images/3-BlogsPosted/3.3-Blog3/blog3-1.png)
 
-<img width="1056" height="572" alt="image" src="https://github.com/user-attachments/assets/10038089-9db8-4ffb-be37-a78829569343" />
+![Sơ đồ Blog 3 (2)](../../../static/images/3-BlogsPosted/3.3-Blog3/blog3-2.png)
 
 **Link**
 
